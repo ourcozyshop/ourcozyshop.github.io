@@ -1,2 +1,2 @@
-# Manish-Mittal
+# Our Cozy Shop
 Our Cozy Shop 
