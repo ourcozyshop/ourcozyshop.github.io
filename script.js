@@ -1,4 +1,4 @@
-const WA_NUMBER = "919312036860";
+const WA_NUMBER = "To be Provided Soon";
 const products = [
  {id:1,cat:"paper",brand:"Paper Nest",name:"Pastel Notebook Set",desc:"A set of 3 pretty notebooks for your ideas.",price:249,img:"https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=700&q=80"},
  {id:2,cat:"paper",brand:"Paper Nest",name:"Everyday Pen Pack",desc:"Smooth-writing pens for work and study.",price:99,img:"https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=700&q=80"},
