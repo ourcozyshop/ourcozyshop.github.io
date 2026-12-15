@@ -24,7 +24,7 @@ function renderProducts(filter="all"){
  const list=filter==="all"?products:products.filter(p=>p.cat===filter);
  grid.innerHTML=list.map(p=>`<article class="product-card"><div class="product-image"><img src="${p.img}" alt="${p.name}" loading="lazy"><span class="product-tag">${p.brand}</span></div><div class="product-info"><span class="product-brand">${p.brand}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="product-bottom"><span class="price">${money(p.price)}</span><button class="add-button" data-add="${p.id}">＋ Add</button></div></div></article>`).join("");
 }
-function add(id){cart[id]=(cart[id]||0)+1;updateCart();toast("Added to your bag ♡")}
+function add(id){cart[id]=(cart[id]||0)+1;updateCart();toast("Added to your Your Cart ♡")}
 function updateCart(){
  const entries=Object.entries(cart).filter(([,q])=>q>0),count=entries.reduce((s,[,q])=>s+q,0),total=entries.reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);
  document.getElementById("cartCount").textContent=count;document.getElementById("drawerCount").textContent=`(${count})`;document.getElementById("cartTotal").textContent=money(total);
