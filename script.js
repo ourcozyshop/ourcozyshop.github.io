@@ -28,7 +28,7 @@ function add(id){cart[id]=(cart[id]||0)+1;updateCart();toast("Added to your Your
 function updateCart(){
  const entries=Object.entries(cart).filter(([,q])=>q>0),count=entries.reduce((s,[,q])=>s+q,0),total=entries.reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);
  document.getElementById("cartCount").textContent=count;document.getElementById("drawerCount").textContent=`(${count})`;document.getElementById("cartTotal").textContent=money(total);
- document.getElementById("cartItems").innerHTML=entries.length?entries.map(([id,q])=>{const p=products.find(x=>x.id==id);return `<div class="cart-row"><div><strong>${p.name}</strong><small>${p.brand} · ${money(p.price)} each</small></div><div class="quantity"><button data-qty="${id}" data-delta="-1">−</button><span>${q}</span><button data-qty="${id}" data-delta="1">+</button></div></div>`}).join(""):`<p class="empty-cart">Your bag is waiting for something lovely. ♡</p>`;
+ document.getElementById("cartItems").innerHTML=entries.length?entries.map(([id,q])=>{const p=products.find(x=>x.id==id);return `<div class="cart-row"><div><strong>${p.name}</strong><small>${p.brand} · ${money(p.price)} each</small></div><div class="quantity"><button data-qty="${id}" data-delta="-1">−</button><span>${q}</span><button data-qty="${id}" data-delta="1">+</button></div></div>`}).join(""):`<p class="empty-cart">Your Your Cart is waiting for something lovely. ♡</p>`;
 }
 function openCart(){cartDrawer.classList.add("open");backdrop.classList.add("show");cartDrawer.setAttribute("aria-hidden","false")}
 function closeCart(){cartDrawer.classList.remove("open");backdrop.classList.remove("show");cartDrawer.setAttribute("aria-hidden","true")}
