@@ -43,7 +43,7 @@ function setFilter(f){document.querySelectorAll(".filter").forEach(b=>b.classLis
 document.getElementById("showAll").addEventListener("click",()=>setFilter("all"));
 document.getElementById("cartOpen").addEventListener("click",openCart);document.getElementById("cartClose").addEventListener("click",closeCart);backdrop.addEventListener("click",closeCart);
 document.getElementById("checkoutForm").addEventListener("submit",e=>{
- e.preventDefault();const entries=Object.entries(cart).filter(([,q])=>q>0);if(!entries.length){toast("Your bag is empty");return}
+ e.preventDefault();const entries=Object.entries(cart).filter(([,q])=>q>0);if(!entries.length){toast("Your Your Cart is empty");return}
  const name=document.getElementById("customerName").value.trim(),address=document.getElementById("customerAddress").value.trim();if(!name||!address)return;
  const lines=entries.map(([id,q])=>{const p=products.find(x=>x.id==id);return `• ${p.name} (${p.brand}) x ${q} = ${money(p.price*q)}`});
  const total=entries.reduce((s,[id,q])=>s+products.find(p=>p.id==id).price*q,0);
