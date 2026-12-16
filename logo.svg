@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#173d2d"/><stop offset="1" stop-color="#2a5c43"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8cf9c"/><stop offset=".5" stop-color="#b08d57"/><stop offset="1" stop-color="#e8cf9c"/></linearGradient>
+</defs>
+<rect width="140" height="140" rx="34" fill="url(#bg)"/>
+<circle cx="70" cy="70" r="49" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<circle cx="70" cy="70" r="43" fill="none" stroke="url(#gold)" stroke-width=".8" opacity=".65"/>
+<text x="70" y="79" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#f7eddb" letter-spacing="1">OC</text>
+<path d="M50 94h40" stroke="url(#gold)" stroke-width="1.4"/>
+<text x="70" y="109" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.4" letter-spacing="2.2" fill="#d9c39a">OUR COZY SHOP</text>
+<path d="M70 20c-5 6-5 12 0 17 5-5 5-11 0-17z" fill="url(#gold)" opacity=".9"/>
+</svg>
