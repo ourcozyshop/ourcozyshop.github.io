@@ -1,113 +1,197 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Our Cozy Shop — premium brands, one destination for happiness. Shop stationery, lifestyle essentials, cuddly soft toys and homemade chocolates.">
-  <title>Our Cozy Shop | Premium Brands, One Destination for Happiness</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Cozy Shop | Stationery, Lifestyle, Kids Gifts &amp; Chocolates</title>
+<meta content="Our Cozy Shop brings together PaperNest, Pali Collection, Cuddle Cub and Choco Bliss. Order on WhatsApp." name="description"/>
+<link href="assets/logo.svg" rel="icon" type="image/svg+xml"/>
+<link href="styles.css" rel="stylesheet"/>
 </head>
 <body>
-  <div class="announcement">Little joys, thoughtful gifts & everyday favourites — all in one cozy place.</div>
-  <header class="site-header">
-    <a class="brand-mark" href="#" aria-label="Our Cozy Shop home">
-      <span class="brand-icon">✿</span>
-      <span><strong>OUR COZY SHOP</strong><small>Your Destination for Happiness</small></span>
-    </a>
-    <nav class="desktop-nav">
-      <a href="#brands">Our Brands</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
-    </nav>
-    <button class="cart-trigger" id="cartOpen" aria-label="Open shopping cart">Your Cart <span id="cartCount">0</span></button>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
-        <h1>Find your happy.<br><em>Feel right at home.</em></h1>
-        <p>From everyday essentials to heartwarming gifts, discover four lovely brands curated to make life a little sweeter.</p>
-        <a class="button button-dark" href="#brands">Explore our brands <span>↗</span></a>
-        <div class="hero-note"><span>✦</span> Thoughtfully picked. Happily shared.</div>
-      </div>
-      <div class="hero-art">
-        <img src="https://images.unsplash.com/photo-1513510303122-5d9e4a3d1e0b?auto=format&fit=crop&w=1100&q=85" alt="Warm, cozy home and gift inspiration" onerror="this.src='https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1100&q=85'">
-        <div class="floating-note"><span>♡</span><strong>Made for<br>little moments</strong></div>
-      </div>
-    </section>
-
-    <section class="brands-section section-wrap" id="brands">
-      <div class="section-heading">
-        <span class="eyebrow">FOUR WORLDS. ONE HAPPY PLACE.</span>
-        <h2>Meet our lovely brands</h2>
-        <p>Choose a collection to explore its little treasures.</p>
-      </div>
-      <div class="brand-grid">
-        <button class="brand-card paper" data-category="paper">
-          <img src="https://images.unsplash.com/photo-1455390582262-044c 베?auto=format&fit=crop&w=900&q=85" alt="Stationery notebooks and pens" onerror="this.src='https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85'">
-          <span class="card-number">01 / CREATE</span><span class="brand-card-content"><strong>Paper Nest</strong><small>Creativity & Stationery</small><i>Explore collection ↗</i></span>
-        </button>
-        <button class="brand-card pali" data-category="pali">
-          <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=900&q=85" alt="Elegant home textiles and lifestyle decor">
-          <span class="card-number">02 / STYLE</span><span class="brand-card-content"><strong>Pali Collection</strong><small>Style & Lifestyle</small><i>Explore collection ↗</i></span>
-        </button>
-        <button class="brand-card cuddle" data-category="cuddle">
-          <img src="https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=900&q=85" alt="Soft teddy bear plush toy">
-          <span class="card-number">03 / CUDDLE</span><span class="brand-card-content"><strong>Cuddle Cub</strong><small>Love, Hugs & Cuddles</small><i>Explore collection ↗</i></span>
-        </button>
-        <button class="brand-card choco" data-category="choco">
-          <img src="https://images.unsplash.com/photo-1548907040-4d42c2f4b4f5?auto=format&fit=crop&w=900&q=85" alt="Assorted handmade chocolates">
-          <span class="card-number">04 / INDULGE</span><span class="brand-card-content"><strong>Choco Bliss</strong><small>Sweetness in Every Moment</small><i>Explore collection ↗</i></span>
-        </button>
-      </div>
-    </section>
-
-    <section class="shop-section" id="shop">
-      <div class="section-wrap">
-        <div class="shop-heading">
-          <div><span class="eyebrow">A FEW THINGS TO LOVE</span><h2 id="shopTitle">Shop the collections</h2><p id="shopSubtitle">Little finds, lovely prices.</p></div>
-          <button class="text-button" id="showAll">View all products ↗</button>
-        </div>
-        <div class="filter-row" id="filters">
-          <button class="filter active" data-filter="all">All</button>
-          <button class="filter" data-filter="paper">Paper Nest</button>
-          <button class="filter" data-filter="pali">Pali Collection</button>
-          <button class="filter" data-filter="cuddle">Cuddle Cub</button>
-          <button class="filter" data-filter="choco">Choco Bliss</button>
-        </div>
-        <div class="product-grid" id="productGrid"></div>
-        <p class="sample-note">Displayed prices are illustrative sample prices and can be edited before publishing.</p>
-      </div>
-    </section>
-
-    <section class="story-section section-wrap" id="story">
-      <div class="story-image"><img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1100&q=85" alt="A warm moment shared with loved ones"></div>
-      <div class="story-copy"><span class="eyebrow">THE COZY PROMISE</span><h2>Small joys.<br><em>Big smiles.</em></h2><p>Our Cozy Shop brings together four unique collections under one happy roof — creative stationery, everyday lifestyle finds, cuddly companions and homemade chocolate treats.</p><p>Whether you're shopping for yourself or someone special, there's a little happiness waiting here.</p><a class="text-button" href="#brands">Discover our brands ↗</a></div>
-    </section>
-
-    <section class="contact-band" id="contact">
-      <div><span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span><h2>Need a hand finding<br>something lovely?</h2><p>Questions, custom requests or an order enquiry? Say hello.</p></div>
-      <div class="contact-actions"><a class="button button-light" href="https://wa.me/9312036860" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><a class="email-link" href="mailto:Ourcozyshop@gmail.com">Ourcozyshop@gmail.com</a><span>Call / WhatsApp: +91 93120 36860</span></div>
-    </section>
-  </main>
-
-  <footer><a class="footer-brand" href="#">OUR COZY SHOP</a><span>Paper Nest · Pali Collection · Cuddle Cub · Choco Bliss</span><small>© <span id="year"></span> Our Cozy Shop. All rights reserved.</small></footer>
-
-  <div class="drawer-backdrop" id="backdrop"></div>
-  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
-    <div class="drawer-head"><div><span class="eyebrow">YOUR LITTLE FINDS</span><h2>Your Bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="cartClose" aria-label="Close cart">×</button></div>
-    <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is waiting for something lovely. ♡</p></div>
-    <div class="cart-bottom"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><p class="cart-help">Delivery charges, if any, can be confirmed on WhatsApp.</p>
-      <form id="checkoutForm">
-        <label>Your name<input id="customerName" required placeholder="Enter your name"></label>
-        <label>Delivery address<textarea id="customerAddress" required placeholder="Enter your complete address"></textarea></label>
-        <button class="button button-dark full" type="submit">Order on WhatsApp ↗</button>
-      </form>
-    </div>
-  </aside>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="script.js"></script>
+<div class="top-strip">Colourful finds for everyday joy · Order on WhatsApp</div>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="Our Cozy Shop home" class="brand" href="index.html">
+<img alt="Our Cozy Shop logo" class="logo" src="assets/logo.svg"/>
+<span class="brand-text"><strong>Our Cozy Shop</strong><small>Four brands. One cosy place.</small></span>
+</a>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<nav aria-label="Main menu" class="main-nav" id="mainNav">
+<a href="index.html">Home</a>
+<a href="papernest.html">PaperNest</a>
+<a href="pali-collection.html">Pali Collection</a>
+<a href="cuddle-cub.html">Cuddle Cub</a>
+<a href="choco-bliss.html">Choco Bliss</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+<a class="nav-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20place%20an%20order." rel="noopener" target="_blank">Chat / Order on WhatsApp</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="home-hero">
+<div class="container hero-inner">
+<div class="hero-copy">
+<span class="eyebrow">Welcome to Our Cozy Shop</span>
+<h1>Colourful finds for <em>everyday joy</em>.</h1>
+<p>Stationery se lekar soft toys, cosy home essentials aur homemade chocolates tak — four loved brands, one cosy place.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#brands">Shop by brand</a>
+<a class="btn btn-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20place%20an%20order." rel="noopener" target="_blank">💬 Order on WhatsApp</a>
+</div>
+<div class="hero-points">
+<span>✓ Curated products</span><span>✓ WhatsApp ordering</span><span>✓ Friendly help</span>
+</div>
+</div>
+<div aria-hidden="true" class="hero-art">
+<div class="art-card a1">✏️<span>PaperNest</span></div>
+<div class="art-card a2">🧵<span>Pali Collection</span></div>
+<div class="art-card a3">🧸<span>Cuddle Cub</span></div>
+<div class="art-card a4">🍫<span>Choco Bliss</span></div>
+</div>
+</div>
+</section>
+<section class="section" id="brands">
+<div class="container">
+<div class="section-head">
+<div><span class="eyebrow">Four brands, one shop</span><h2>Find your favourite corner</h2></div>
+<p>Har brand ka apna colour, apna mood aur apni little collection.</p>
+</div>
+<div class="brand-grid">
+<a class="brand-card papernest" href="papernest.html">
+<div class="brand-card-icon">✏️</div>
+<span class="eyebrow">Stationery &amp; Education</span>
+<h3>PaperNest</h3>
+<p>Stationery, school supplies &amp; art essentials</p>
+<span class="text-link">Explore collection →</span>
+</a>
+<a class="brand-card pali" href="pali-collection.html">
+<div class="brand-card-icon">🧵</div>
+<span class="eyebrow">Fashion &amp; Lifestyle</span>
+<h3>Pali Collection</h3>
+<p>Clothing &amp; lifestyle collection</p>
+<span class="text-link">Explore collection →</span>
+</a>
+<a class="brand-card cuddle" href="cuddle-cub.html">
+<div class="brand-card-icon">🧸</div>
+<span class="eyebrow">Kids’ Gifts &amp; Soft Toys</span>
+<h3>Cuddle Cub</h3>
+<p>Teddy bears, soft toys &amp; kids’ gifts</p>
+<span class="text-link">Explore collection →</span>
+</a>
+<a class="brand-card choco" href="choco-bliss.html">
+<div class="brand-card-icon">🍫</div>
+<span class="eyebrow">Chocolates &amp; Sweet Gifts</span>
+<h3>Choco Bliss</h3>
+<p>Homemade chocolates &amp; dry-fruit sweets</p>
+<span class="text-link">Explore collection →</span>
+</a></div>
+</div>
+</section>
+<section class="section soft-bg">
+<div class="container">
+<div class="section-head">
+<div><span class="eyebrow">Handpicked for you</span><h2>Featured products</h2></div>
+<p>Kuch favourites jo sabse pehle nazar aane chahiye.</p>
+</div>
+<div class="product-grid">
+<article class="product-card" data-category="Soft Toys" data-name="soft toys">
+<div aria-hidden="true" class="product-visual cuddle has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/d9bbfb5f-58ce-51ef-b0a9-2bf8398f6180/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')"><span>🧸</span><small>Soft Toys</small></div>
+<div class="product-info">
+<span class="product-cat">Soft Toys</span>
+<h3>Soft Toys</h3>
+<div class="product-bottom">
+<strong class="price">₹499</strong>
+<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20Soft%20Toys%20%28Cuddle%20Cub%29%20priced%20at%20%E2%82%B9499." rel="noopener" target="_blank">Enquire</a>
+</div>
+</div>
+</article>
+<article class="product-card" data-category="Kesar Sweets" data-name="golden kesar bliss">
+<div aria-hidden="true" class="product-visual choco has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/4a49ad30-c808-56f9-93a4-3fa4c14cd394/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')"><span>🍯</span><small>Kesar Sweets</small></div>
+<div class="product-info">
+<span class="product-cat">Kesar Sweets</span>
+<h3>Golden Kesar Bliss</h3>
+<div class="product-bottom">
+<strong class="price">₹449</strong>
+<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20Golden%20Kesar%20Bliss%20%28Choco%20Bliss%29%20priced%20at%20%E2%82%B9449." rel="noopener" target="_blank">Enquire</a>
+</div>
+</div>
+</article>
+<article class="product-card" data-category="Stationery" data-name="a4 paper reams">
+<div aria-hidden="true" class="product-visual papernest has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/4fc47ba2-9864-55f9-b14e-300a142a0d4c/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')"><span>📒</span><small>Stationery</small></div>
+<div class="product-info">
+<span class="product-cat">Stationery</span>
+<h3>A4 Paper Reams</h3>
+<div class="product-bottom">
+<strong class="price">₹250</strong>
+<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20A4%20Paper%20Reams%20%28PaperNest%29%20priced%20at%20%E2%82%B9250." rel="noopener" target="_blank">Enquire</a>
+</div>
+</div>
+</article>
+<article class="product-card" data-category="Bedsheets" data-name="double bedsheet">
+<div aria-hidden="true" class="product-visual pali has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/08edad59-423d-56aa-889f-f62bbce67d44/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')"><span>🛏️</span><small>Bedsheets</small></div>
+<div class="product-info">
+<span class="product-cat">Bedsheets</span>
+<h3>Double Bedsheet</h3>
+<div class="product-bottom">
+<strong class="price">₹499</strong>
+<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20Double%20Bedsheet%20%28Pali%20Collection%29%20priced%20at%20%E2%82%B9499." rel="noopener" target="_blank">Enquire</a>
+</div>
+</div>
+</article></div>
+</div>
+</section>
+<section class="section">
+<div class="container split-feature">
+<div class="feature-panel cuddle">
+<span class="eyebrow">Cuddle Cub</span>
+<h2>Soft toys &amp; kids’ gift hampers</h2>
+<p>Gift somebody a squishy hug. Cuddle Cub mein soft toys aur kids’ gift items milte hain — birthday, return gift ya just-because ke liye.</p>
+<a class="btn btn-light" href="cuddle-cub.html">Explore Cuddle Cub</a>
+</div>
+<div class="feature-panel choco">
+<span class="eyebrow">Choco Bliss</span>
+<h2>Homemade chocolates &amp; laddoos</h2>
+<p>Kesar sweets, dry-fruit laddoos aur fruity chocolates. It’s Homemade Chocolate — By OurCozyShop.</p>
+<a class="btn btn-light" href="choco-bliss.html">Explore Choco Bliss</a>
+</div>
+</div>
+</section>
+<section class="section wa-banner">
+<div class="container wa-banner-inner">
+<div><span class="eyebrow">Easy ordering</span><h2>Product pasand aaya? WhatsApp par poochho.</h2><p>Product ka naam, price aur availability — sab WhatsApp par confirm kar sakte ho.</p></div>
+<a class="btn btn-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20a%20product." rel="noopener" target="_blank">💬 Start a WhatsApp chat</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<h3>Our Cozy Shop</h3>
+<p>Four thoughtfully chosen brands — stationery, lifestyle, kids’ gifts aur homemade chocolates.</p>
+<p class="footer-note">OurCozyShop.in</p>
+</div>
+<div>
+<h4>Explore</h4>
+<a href="papernest.html">PaperNest</a>
+<a href="pali-collection.html">Pali Collection</a>
+<a href="cuddle-cub.html">Cuddle Cub</a>
+<a href="choco-bliss.html">Choco Bliss</a>
+</div>
+<div>
+<h4>Connect With Us on WhatsApp</h4>
+<p>Product enquiry, price confirmation aur order — sab WhatsApp par.</p>
+<a class="btn btn-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire." rel="noopener" target="_blank">💬 Chat on WhatsApp</a>
+</div>
+</div>
+<div class="container footer-bottom">
+<span>© 2026 Our Cozy Shop. All rights reserved.</span>
+<span>Made with care · OurCozyShop.in</span>
+</div>
+</footer>
+<a aria-label="Chat on WhatsApp" class="floating-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire." rel="noopener" target="_blank">💬</a>
+<script src="script.js"></script>
 </body>
 </html>
