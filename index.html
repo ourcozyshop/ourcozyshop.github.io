@@ -1,200 +1,97 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Our Cozy Shop | Stationery, Lifestyle, Kids Gifts &amp; Chocolates</title>
-<meta content="Our Cozy Shop brings together PaperNest, Pali Collection, Cuddle Cub and Choco Bliss. Order on WhatsApp." name="description"/>
-<link href="assets/logo.png" rel="icon" type="image/svg+xml"/>
-<link href="styles.css" rel="stylesheet"/>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff5f7">
+<meta name="description" content="Explore Cuddle Cub, Paper Nest, Pali Collection and Choco Bliss at Our Cozy Shop.">
+<title>Our Cozy Shop | Shop • Gift • Smile</title>
+<style>
+:root{--ink:#3d2634;--muted:#776574;--pink:#ef6c9a;--deep:#9d285c;--cream:#fff8f2;--line:#f0dce5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial, sans-serif}
+a{text-decoration:none;color:inherit}.wrap{width:min(1180px,calc(100% - 34px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#fffafcdd;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}.logo{width:min(330px,52vw);height:66px;object-fit:contain;object-position:left center;border-radius:8px}
+.nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:0 0 12px}.nav a{font-size:13px;font-weight:700;color:#644456}.nav a:hover{color:var(--pink)}
+.wa{display:inline-flex;align-items:center;gap:8px;background:#16a85a;color:white;padding:13px 19px;border-radius:999px;font-weight:800;box-shadow:0 8px 22px #16a85a30;white-space:nowrap}
+.hero{padding:38px 0 32px;background:radial-gradient(circle at 12% 20%,#ffe0e9,transparent 32%),radial-gradient(circle at 88% 70%,#ffe8cb,transparent 30%),linear-gradient(115deg,#fff3f5,#fffaf1 55%,#f8edff);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:25px}.eyebrow{display:inline-block;padding:8px 14px;border-radius:99px;background:#ffe3ec;color:#a52c60;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-2px;margin:17px 0;color:#762044}h1 span{color:#e65f91}.hero p{font-size:17px;line-height:1.7;color:var(--muted);max-width:550px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.primary{display:inline-block;background:#a92e62;color:#fff;border-radius:999px;padding:13px 20px;font-weight:800}
+.gift-stage{min-height:310px;position:relative;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.gift{width:clamp(90px,13vw,150px);height:clamp(105px,15vw,175px);position:relative;border-radius:12px 12px 18px 18px;box-shadow:0 18px 35px #82435b25;transform:rotate(var(--r));background:linear-gradient(135deg,var(--a),var(--b));}
+.gift:before{content:"";position:absolute;left:43%;top:0;width:14%;height:100%;background:#fff9d9aa}.gift:after{content:"";position:absolute;left:0;right:0;top:22%;height:13%;background:#fff9d9aa}
+.gift i{position:absolute;top:-30px;left:27%;width:46%;height:40px;border:10px solid var(--bow);border-radius:50% 50% 0 50%;transform:rotate(-20deg)}
+.gift i:after{content:"";position:absolute;left:38px;top:0;width:100%;height:100%;border:10px solid var(--bow);border-radius:50% 50% 50% 0;transform:rotate(40deg)}
+.flower{font-size:56px;filter:drop-shadow(0 8px 5px #a45b6633)}.gift-caption{position:absolute;bottom:5px;left:50%;transform:translateX(-50%);background:#fff;padding:10px 17px;border-radius:99px;font-weight:800;color:#8c2854;box-shadow:0 8px 25px #a64a6b22;white-space:nowrap}
+.brand-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:24px 0}.brand-tile{padding:18px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 25px #6d3c4b0b}.brand-tile b{display:block;font-size:20px;margin:5px 0}.brand-tile span{font-size:28px}.brand-tile small{color:var(--muted)}
+section.products{padding:42px 0;border-top:1px solid var(--line)}.section-title{text-align:center;margin-bottom:24px}.section-title h2{font-size:clamp(28px,4vw,40px);margin:8px 0}.section-title p{color:var(--muted);margin:0}
+.brand-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;margin-bottom:18px;background:var(--tint)}.brand-head h2{margin:0;font-size:28px}.brand-head p{margin:6px 0 0;color:#6c5965}
+.search{display:block;width:100%;max-width:430px;margin:0 auto 20px;border:1px solid #e9d6df;background:#fff;border-radius:14px;padding:13px 16px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:12px;min-width:0;box-shadow:0 6px 18px #7444590a;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 12px 26px #74445918}
+.art{height:112px;border-radius:12px;display:grid;place-items:center;font-size:49px;margin-bottom:10px;background:linear-gradient(140deg,var(--c1),var(--c2));position:relative;overflow:hidden}.art:after{content:"";position:absolute;width:85px;height:85px;border:1px solid #ffffff99;border-radius:50%;right:-20px;top:-25px}
+.card h3{font-size:14px;line-height:1.35;margin:0 0 8px;min-height:38px}.price{font-weight:900;color:#a72d62;font-size:17px;margin-top:auto}.unit{font-size:10px;color:#8a7b85;font-weight:500}.enquire{display:block;margin-top:10px;font-size:12px;font-weight:800;color:#159653}
+footer{background:#442a3b;color:white;padding:35px 0 90px;margin-top:30px;text-align:center}footer p{color:#e7d5df;line-height:1.6}.foot-wa{margin:12px auto}
+.floating{position:fixed;right:18px;bottom:18px;z-index:30}
+@media(max-width:900px){.grid{grid-template-columns:repeat(4,1fr)}.hero-grid{grid-template-columns:1fr 1fr}.brand-strip{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.top{align-items:center}.logo{height:55px;width:48vw}.top .wa{padding:10px 12px;font-size:12px}.nav{gap:13px;justify-content:center}.nav a{font-size:12px}.hero-grid{grid-template-columns:1fr}.gift-stage{min-height:240px}.brand-strip{gap:9px}.brand-tile{padding:13px}.brand-tile b{font-size:17px}.grid{grid-template-columns:repeat(2,1fr)}.brand-head{align-items:flex-start;flex-direction:column}.brand-head h2{font-size:24px}}
+@media(max-width:370px){.grid{gap:8px}.card{padding:9px}.art{height:95px;font-size:42px}}
+</style>
 </head>
 <body>
-<div class="top-strip">Colourful finds for everyday joy · Order on WhatsApp</div>
-<header class="site-header">
-<div class="container header-inner">
-<a aria-label="Our Cozy Shop home" class="brand" href="index.html">
-<img alt="Our Cozy Shop logo" class="logo" src="assets/logo.png"/>
-<span class="brand-text"><strong>Our Cozy Shop</strong><small>Premium brands. One cosy place.</small></span>
-</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
-<nav aria-label="Main menu" class="main-nav" id="mainNav">
-<a href="index.html">Home</a>
-<a href="papernest.html">PaperNest</a>
-<a href="pali-collection.html">Pali Collection</a>
-<a href="cuddle-cub.html">Cuddle Cub</a>
-<a href="choco-bliss.html">Choco Bliss</a>
-<a href="about.html">About Us</a>
-<a href="contact.html">Contact Us</a>
-<a class="nav-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20place%20an%20order." rel="noopener" target="_blank">Chat / Order on WhatsApp</a>
-</nav>
+<header><div class="wrap">
+ <div class="top"><a href="#home"><img class="logo" src="assets/our-cozy-shop-logo.jpg" alt="Our Cozy Shop logo"></a><a class="wa" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">☏ WhatsApp Inquiry</a></div>
+ <nav class="nav"><a href="#home">Home</a><a href="#cuddle">Cuddle Cub</a><a href="#paper">Paper Nest</a><a href="#pali">Pali Collection</a><a href="#choco">Choco Bliss</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">One Shop · Four Brands · Endless Choices</span><h1>Shop Smart.<br><span>Shop Cozy!</span></h1><p>Welcome to Our Cozy Shop — discover thoughtful gifts, stationery essentials, beautiful home textiles and homemade chocolate delights, all in one happy place.</p><div class="hero-actions"><a class="primary" href="#collections">Explore Collections ↓</a><a class="wa" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20please%20share%20your%20product%20details." target="_blank" rel="noopener">WhatsApp Inquiry</a></div></div>
+<div class="gift-stage" aria-label="Gift boxes, flowers and wrapped presents"><div class="gift" style="--a:#ff9fbd;--b:#f65e91;--bow:#a92e62;--r:-7deg"><i></i></div><div class="gift" style="--a:#ffd78b;--b:#ffad57;--bow:#a85a24;--r:5deg"><i></i></div><div class="gift" style="--a:#b9a5f5;--b:#8970dc;--bow:#5b42aa;--r:-3deg"><i></i></div><div class="flower">💐</div><div class="gift-caption">Gifts · Essentials · Happiness</div></div>
+</div></section>
+<div class="wrap brand-strip" id="collections">
+ <a class="brand-tile" href="#cuddle"><span>🎀</span><b>Cuddle Cub</b><small>Soft Toys & Kids Accessories</small></a>
+ <a class="brand-tile" href="#paper"><span>✏️</span><b>Paper Nest</b><small>Stationery & School Supplies</small></a>
+ <a class="brand-tile" href="#pali"><span>🛏️</span><b>Pali Collection</b><small>Bedsheets & Home Textiles</small></a>
+ <a class="brand-tile" href="#choco"><span>🍫</span><b>Choco Bliss</b><small>Homemade Chocolates & Sweets</small></a>
 </div>
-</header>
-<main>
-<section class="home-hero">
-<div class="container hero-inner">
-<div class="hero-copy">
-<span class="eyebrow">Welcome to Our Cozy Shop</span>
-<h1>Colourful finds for <em>everyday joy</em>.</h1>
-<p>Stationery se lekar soft toys, cosy home essentials aur homemade chocolates tak — four loved brands, one cosy place.</p>
-<div class="hero-actions">
-<a class="btn btn-primary" href="#brands">Shop by brand</a>
-<a class="btn btn-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20place%20an%20order." rel="noopener" target="_blank">💬 Order on WhatsApp</a>
-</div>
-<div class="hero-points">
-<span>✓ Curated products</span><span>✓ WhatsApp ordering</span><span>✓ Friendly help</span>
-</div>
-</div>
-<div aria-hidden="true" class="hero-art">
-<div class="art-card a1">✏️<span>PaperNest</span></div>
-<div class="art-card a2">🧵<span>Pali Collection</span></div>
-<div class="art-card a3">🧸<span>Cuddle Cub</span></div>
-<div class="art-card a4">🍫<span>Choco Bliss</span></div>
-</div>
-</div>
-</section>
-<section class="section" id="brands">
-<div class="container">
-<div class="section-head">
-<div><span class="eyebrow">Premium brands, one shop</span><h2>Find your favourite corner</h2></div>
-<p>Har brand ka apna colour, apna mood aur apni little collection.</p>
-</div>
-<div class="brand-grid">
-<a class="brand-card papernest has-image" href="papernest.html" style="background-image:linear-gradient(180deg,rgba(20,30,20,.12),rgba(20,30,20,.72)),url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/4fc47ba2-9864-55f9-b14e-300a142a0d4c/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')">
-<div class="brand-card-icon">✏️</div>
-<span class="eyebrow">Stationery &amp; Education</span>
-<h3>PaperNest</h3>
-<p>Stationery, school supplies &amp; art essentials</p>
-<span class="text-link">Explore collection →</span>
-</a>
-<a class="brand-card pali has-image" href="pali-collection.html" style="background-image:linear-gradient(180deg,rgba(20,30,20,.12),rgba(20,30,20,.72)),url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/08edad59-423d-56aa-889f-f62bbce67d44/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')">
-<div class="brand-card-icon">🧵</div>
-<span class="eyebrow">Fashion &amp; Lifestyle</span>
-<h3>Pali Collection</h3>
-<p>Clothing &amp; lifestyle collection</p>
-<span class="text-link">Explore collection →</span>
-</a>
-<a class="brand-card cuddle has-image" href="cuddle-cub.html" style="background-image:linear-gradient(180deg,rgba(20,30,20,.12),rgba(20,30,20,.72)),url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/d9bbfb5f-58ce-51ef-b0a9-2bf8398f6180/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')">
-<div class="brand-card-icon">🧸</div>
-<span class="eyebrow">Kids’ Gifts &amp; Soft Toys</span>
-<h3>Cuddle Cub</h3>
-<p>Teddy bears, soft toys &amp; kids’ gifts</p>
-<span class="text-link">Explore collection →</span>
-</a>
-<a class="brand-card choco has-image" href="choco-bliss.html" style="background-image:linear-gradient(180deg,rgba(20,30,20,.12),rgba(20,30,20,.72)),url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/4a49ad30-c808-56f9-93a4-3fa4c14cd394/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg')">
-<div class="brand-card-icon">🍫</div>
-<span class="eyebrow">Chocolates &amp; Sweet Gifts</span>
-<h3>Choco Bliss</h3>
-<p>Homemade chocolates &amp; dry-fruit sweets</p>
-<span class="text-link">Explore collection →</span>
-</a></div>
-</div>
-</section>
-<section class="section soft-bg">
-<div class="container">
-<div class="section-head">
-<div><span class="eyebrow">Handpicked for you</span><h2>Featured products</h2></div>
-<p>Kuch favourites jo sabse pehle nazar aane chahiye.</p>
-</div>
-<div class="product-grid">
-<article class="product-card" data-category="Soft Toys" data-name="soft toys">
-<div aria-hidden="true" class="product-visual cuddle has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/d9bbfb5f-58ce-51ef-b0a9-2bf8398f6180/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg');background-position:45% 35%"><span>🧸</span><small>Soft Toys</small></div>
-<div class="product-info">
-<span class="product-cat">Soft Toys</span>
-<h3>Soft Toys</h3>
-<div class="product-bottom">
-<strong class="price">₹499</strong>
-<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20Soft%20Toys%20%28Cuddle%20Cub%29%20priced%20at%20%E2%82%B9499." rel="noopener" target="_blank">Enquire</a>
-</div>
-</div>
-</article>
-<article class="product-card" data-category="Kesar Sweets" data-name="golden kesar bliss">
-<div aria-hidden="true" class="product-visual choco has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/803a98ae-30dd-5ac7-9789-0ae4820ba944/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg');background-position:45% 35%"><span>🍯</span><small>Kesar Sweets</small></div>
-<div class="product-info">
-<span class="product-cat">Kesar Sweets</span>
-<h3>Golden Kesar Bliss</h3>
-<div class="product-bottom">
-<strong class="price">₹449</strong>
-<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20Golden%20Kesar%20Bliss%20%28Choco%20Bliss%29%20priced%20at%20%E2%82%B9449." rel="noopener" target="_blank">Enquire</a>
-</div>
-</div>
-</article>
-<article class="product-card" data-category="Stationery" data-name="a4 paper reams">
-<div aria-hidden="true" class="product-visual papernest has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/4fc47ba2-9864-55f9-b14e-300a142a0d4c/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg');background-position:45% 35%"><span>📒</span><small>Stationery</small></div>
-<div class="product-info">
-<span class="product-cat">Stationery</span>
-<h3>A4 Paper Reams</h3>
-<div class="product-bottom">
-<strong class="price">₹250</strong>
-<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20A4%20Paper%20Reams%20%28PaperNest%29%20priced%20at%20%E2%82%B9250." rel="noopener" target="_blank">Enquire</a>
-</div>
-</div>
-</article>
-<article class="product-card" data-category="Bedsheets" data-name="double bedsheet">
-<div aria-hidden="true" class="product-visual pali has-photo" style="background-image:url('https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/08edad59-423d-56aa-889f-f62bbce67d44/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg');background-position:45% 35%"><span>🛏️</span><small>Bedsheets</small></div>
-<div class="product-info">
-<span class="product-cat">Bedsheets</span>
-<h3>Double Bedsheet</h3>
-<div class="product-bottom">
-<strong class="price">₹499</strong>
-<a class="mini-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20Double%20Bedsheet%20%28Pali%20Collection%29%20priced%20at%20%E2%82%B9499." rel="noopener" target="_blank">Enquire</a>
-</div>
-</div>
-</article></div>
-</div>
-</section>
-<section class="section">
-<div class="container split-feature">
-<div class="feature-panel cuddle">
-<span class="eyebrow">Cuddle Cub</span>
-<h2>Soft toys &amp; kids’ gift hampers</h2>
-<p>Gift somebody a squishy hug. Cuddle Cub mein soft toys aur kids’ gift items milte hain — birthday, return gift ya just-because ke liye.</p>
-<a class="btn btn-light" href="cuddle-cub.html">Explore Cuddle Cub</a>
-</div>
-<div class="feature-panel choco">
-<span class="eyebrow">Choco Bliss</span>
-<h2>Homemade chocolates &amp; laddoos</h2>
-<p>Kesar sweets, dry-fruit laddoos aur fruity chocolates. It’s Homemade Chocolate — By OurCozyShop.</p>
-<a class="btn btn-light" href="choco-bliss.html">Explore Choco Bliss</a>
-</div>
-</div>
-</section>
-<section class="section wa-banner">
-<div class="container wa-banner-inner">
-<div><span class="eyebrow">Easy ordering</span><h2>Product pasand aaya? WhatsApp par poochho.</h2><p>Product ka naam, price aur availability — sab WhatsApp par confirm kar sakte ho.</p></div>
-<a class="btn btn-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire%20about%20a%20product." rel="noopener" target="_blank">💬 Start a WhatsApp chat</a>
-</div>
-</section>
+<div id="product-sections"></div>
+<section class="products" id="contact"><div class="wrap"><div class="section-title"><span class="eyebrow">Let's connect</span><h2>Something caught your eye?</h2><p>Message us on WhatsApp for product details, availability and enquiries.</p><a class="wa foot-wa" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20I%20have%20a%20product%20enquiry." target="_blank" rel="noopener">☏ WhatsApp Inquiry</a></div></div></section>
 </main>
-<footer class="site-footer">
-<div class="container footer-grid">
-<div>
-<h3>Our Cozy Shop</h3>
-<p>A thoughtfully chosen family of premium brands — stationery, lifestyle, kids’ gifts aur homemade chocolates.</p>
-<p class="footer-note">OurCozyShop.in</p>
-</div>
-<div>
-<h4>Explore</h4>
-<a href="papernest.html">PaperNest</a>
-<a href="pali-collection.html">Pali Collection</a>
-<a href="cuddle-cub.html">Cuddle Cub</a>
-<a href="choco-bliss.html">Choco Bliss</a>
-</div>
-<div>
-<h4>Connect With Us on WhatsApp</h4>
-<p>Product enquiry, price confirmation aur order — sab WhatsApp par.</p>
-<a class="btn btn-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire." rel="noopener" target="_blank">💬 Chat on WhatsApp</a>
-</div>
-</div>
-<div class="container footer-bottom">
-<span>© 2026 Our Cozy Shop. All rights reserved.</span>
-<span>Made with care · OurCozyShop.in</span>
-</div>
-</footer>
-<a aria-label="Chat on WhatsApp" class="floating-wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%20want%20to%20enquire." rel="noopener" target="_blank">💬</a>
-<script src="script.js"></script>
-
-
-
-</body>
-</html>
+<footer><div class="wrap"><strong style="font-size:22px">Our Cozy Shop</strong><p>Shop · Smile · Repeat<br>One Shop · Four Brands · Endless Choices</p><a class="wa" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">WhatsApp Inquiry</a><p style="font-size:12px">© <span id="year"></span> Our Cozy Shop. All rights reserved.</p></div></footer>
+<a class="wa floating" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener">☏ WhatsApp</a>
+<script>
+const data = {"cuddle": [["Soft Toys", 499, "🧸"], ["Ferr Clutcher", 50, "🎀"], ["Impor. Clutcher", 60, "✨"], ["Butterfly Clutcher", 40, "🦋"], ["Normal Clutcher", 30, "🌸"], ["Hair Pin - Round", 50, "💎"], ["Scrubber", 19, "🧽"], ["Kitchen Glue Stick Pins", 15, "📌"], ["Zip Lock", 10, "🛍️"], ["Kids Hair Accessories Set", 100, "🎁"], ["Satin Scrunchies", 30, "🪷"], ["Cartoon Theme Hair Clips - 2 Pair", 40, "🐰"], ["Girls Hair Bow with Black Dot", 40, "🎀"], ["Fancy Hair Bows - Ribbon", 45, "🌷"], ["Fancy Choker Hair Bow Clips", 60, "💝"], ["Safety Pin - Golden Color", 30, "📍"], ["Unicorn Pouch", 60, "🦄"]], "paper": [["Small notebooks", 30, "📓"], ["Long notebooks", 50, "📒"], ["Registers", 75, "📚"], ["Drawing books", 40, "🖍️"], ["Rough notebooks", 20, "📔"], ["A4 paper reams", 250, "📄"], ["Chart paper", 8, "🗒️"], ["Blue ball pens", 6, "🖊️"], ["Black pens", 6, "✒️"], ["Gel pens", 12, "🖋️"], ["Pencils", 5, "✏️"], ["Erasers", 3, "◻️"], ["Sharpeners", 5, "🔺"], ["Scales", 10, "📏"], ["Geometry boxes", 50, "📐"], ["Highlighters", 20, "🖍️"], ["Markers", 15, "🖌️"], ["Crayon packs", 45, "🌈"], ["Colour pencil packs", 65, "🎨"], ["Sketch pen packs", 65, "🖊️"], ["Watercolour sets", 75, "🧑‍🎨"], ["Glue bottles", 20, "🧴"], ["Fevicol small packs", 30, "🧪"], ["Glitter sheets", 10, "✨"], ["Foam sheets", 10, "🟪"], ["Scissors", 40, "✂️"], ["Adhesive tape", 15, "📎"], ["Files", 20, "📁"], ["Folders", 25, "🗂️"], ["Staplers", 80, "📎"], ["Stapler pin boxes", 10, "📌"], ["Sticky notes", 30, "🗒️"], ["Envelopes", 4, "✉️"], ["Paper clips packs", 15, "🖇️"], ["Calculators", 140, "🧮"], ["Pencil pouches", 65, "👝"], ["Water bottles", 120, "🧃"], ["Lunch boxes", 150, "🍱"], ["Keychains", 25, "🔑"], ["Birthday candles", 15, "🕯️"], ["Balloon packs", 30, "🎈"], ["Greeting cards", 25, "💌"], ["Gift wrapping sheets", 15, "🎁"], ["Small toys", 55, "🪀"]], "pali": [["Single Bedsheet", 299, "🛏️"], ["Double Bedsheet", 499, "🛌"], ["Fitted Bedsheet", 399, "🧺"], ["Pillow Cover – Single", 79, "🪡"], ["Pillow Cover – Set of 2", 149, "🛋️"], ["Pillow Cover – Set of 5", 299, "🌼"], ["Bathroom Towel – Small", 99, "🧖"], ["Bathroom Towel – Medium", 149, "🧼"], ["Bathroom Towel – Large", 199, "🧺"], ["Kitchen Towel – Single", 49, "🍽️"], ["Kitchen Towel – Set of 2", 89, "🥣"], ["Kitchen Towel – Set of 3", 129, "🧽"]], "choco": [["Golden Kesar Bliss", 449, "🌟"], ["Kesari Magic", 399, "💛"], ["Shahi Kesar Delight", 449, "👑"], ["Rainbow Dry Fruit Laddoo", 399, "🌈"], ["Royal Ratna Laddoo", 449, "💎"], ["Shahi Meva Delight", 449, "🥜"], ["Colorful Khazana", 399, "🎨"], ["Meva Maharaja", 499, "🪔"], ["Nutty Jewel Laddoo", 449, "🌰"], ["Royal Celebration Laddoo", 499, "🎉"], ["Dry Fruit Paradise", 449, "🍯"], ["Tutti Fruity Bliss", 199, "🍬"], ["Rainbow Crunch", 219, "🍭"], ["Fruity Fiesta", 199, "🍓"], ["Color Pop Chocolate", 199, "🍫"], ["Sweet Rainbow Bites", 219, "🟣"], ["Fruity Magic", 199, "🍒"], ["Carnival Chocolate", 229, "🎊"], ["Rainbow Munch", 199, "🍡"]]};
+const sections = [
+ ['cuddle','Cuddle Cub','Soft Toys & Kids Accessories','🎀','#fff0f5',data.cuddle],
+ ['paper','Paper Nest','Stationery & School Supplies','✏️','#eef5ff',data.paper],
+ ['pali','Pali Collection','Bedsheets & Home Essentials','🛏️','#f0f8e9',data.pali],
+ ['choco','Choco Bliss','Homemade Chocolates & Sweets','🍫','#fff2df',data.choco]
+];
+const palettes = [
+ ['#ffe1ed','#f8b9d0'],['#e2efff','#b9d7ff'],['#f1e8ff','#d9c6f4'],['#fff0d9','#ffd3a2'],
+ ['#e5f6ec','#bde5ce'],['#fff0e9','#f7c9b8'],['#fce8f5','#eec8e4']
+];
+function waLink(product, brand){return 'https://wa.me/919312036860?text='+encodeURIComponent('Hi Our Cozy Shop! I would like to enquire about '+product+' from '+brand+'.');}
+const host=document.getElementById('product-sections');
+sections.forEach(([id,name,desc,icon,tint,items],si)=>{
+ const section=document.createElement('section');section.className='products';section.id=id;
+ section.innerHTML=`<div class="wrap"><div class="brand-head" style="--tint:${tint}"><div><h2>${icon} ${name}</h2><p>${desc}</p></div><span style="font-weight:800;color:#8f4568">${items.length} products</span></div><input class="search" type="search" placeholder="Search ${name} products..." aria-label="Search ${name} products"><div class="grid"></div></div>`;
+ const input=section.querySelector('input'),grid=section.querySelector('.grid');
+ function render(){
+  const q=input.value.trim().toLowerCase();
+  const filtered=items.filter(x=>x[0].toLowerCase().includes(q));
+  grid.innerHTML=filtered.length?'':'<p style="color:#786875">No products found. Try another search.</p>';
+  filtered.forEach((item,i)=>{
+   const p=palettes[(i+si*3)%palettes.length];
+   const card=document.createElement('article');card.className='card';
+   const art=document.createElement('div');art.className='art';art.style.setProperty('--c1',p[0]);art.style.setProperty('--c2',p[1]);art.textContent=item[2];
+   const title=document.createElement('h3');title.textContent=item[0];
+   const price=document.createElement('div');price.className='price';price.textContent='₹'+item[1];
+   const unit=document.createElement('span');unit.className='unit';unit.textContent=' / unit';price.appendChild(unit);
+   const link=document.createElement('a');link.className='enquire';link.target='_blank';link.rel='noopener';link.href=waLink(item[0],name);link.textContent='Enquire on WhatsApp →';
+   card.append(art,title,price,link);grid.appendChild(card);
+  });
+ }
+ input.addEventListener('input',render);render();host.appendChild(section);
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
