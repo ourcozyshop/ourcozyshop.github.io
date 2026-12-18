@@ -3,103 +3,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fff8f2">
-<meta name="description" content="Our Cozy Shop — stationery, homemade chocolates and customized gift hampers at Our Homes Society, Sohna.">
-<title>Our Cozy Shop | Stationery, Chocolates & Gifts</title>
-<link rel="preconnect" href="https://images.unsplash.com">
+<meta name="theme-color" content="#fff8ef">
+<title>Our Cozy Shop | Stationery & Chocolates</title>
+<meta name="description" content="Stationery, homemade chocolates and thoughtful gifts at Our Homes Society, Sohna.">
 <style>
-:root{--cream:#fff8f2;--pink:#f2dadd;--rose:#b96f7b;--brown:#49332f;--ink:#49332f;--muted:#806f69;--line:#eadbd3;--sage:#e7ede2;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}button{font:inherit}
-.announcement{background:var(--brown);color:#fff8f2;text-align:center;padding:9px 12px;font:11px Arial,sans-serif;letter-spacing:.13em}
-header{position:sticky;top:0;z-index:10;background:#fff8f2f2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;min-width:max-content}.brand-icon{width:42px;height:42px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:24px;color:var(--rose)}.brand-name{font-size:21px;font-weight:bold;line-height:1}.brand-sub{font:9px Arial,sans-serif;letter-spacing:.15em;color:var(--muted);margin-top:6px}
-nav{display:flex;gap:22px;font:12px Arial,sans-serif;color:var(--muted)}nav a:hover{color:var(--rose)}
-.pill{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:30px;background:var(--rose);color:white;font:bold 12px Arial,sans-serif;border:1px solid var(--rose);transition:.2s}.pill:hover{background:var(--brown);border-color:var(--brown);transform:translateY(-2px)}.pill.light{background:transparent;color:var(--brown);border-color:#cdbbb2}
-.hero{max-width:1180px;margin:auto;padding:58px 22px 66px;display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
-.eyebrow{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.2em;color:var(--rose);font-weight:bold}
-h1{font-size:clamp(43px,5.5vw,72px);font-weight:normal;line-height:1.02;letter-spacing:-.045em;margin:17px 0}h1 em,.accent{color:var(--rose);font-style:italic}
-.hero-copy p,.intro{font:15px/1.85 Arial,sans-serif;color:var(--muted);max-width:490px}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}.micro{font:11px Arial,sans-serif;color:var(--muted);margin-top:19px}
-.hero-pics{height:455px;display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:1fr 1fr;gap:12px;position:relative}.hero-pics img{height:100%;border-radius:18px}.hero-pics .big{grid-row:1/3}.hero-pics .small-top{height:100%}.hero-pics .small-bottom{height:100%}
-.sticker{position:absolute;bottom:24px;left:45%;background:#fffdf9;border:1px solid var(--line);border-radius:50%;width:105px;height:105px;display:grid;place-items:center;text-align:center;color:var(--rose);font:12px/1.4 Arial,sans-serif;transform:rotate(-10deg);box-shadow:0 8px 24px #49332f20}
-section{padding:70px 22px}.wrap{max-width:1180px;margin:auto}.section-title{text-align:center;max-width:660px;margin:0 auto 35px}.section-title h2{font-size:clamp(32px,4vw,46px);font-weight:normal;line-height:1.12;margin:10px 0}.section-title p{font:13px/1.8 Arial,sans-serif;color:var(--muted);margin:0}
-.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.category-card{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden}.category-card img{height:230px}.card-copy{padding:21px}.card-copy h3{font-size:25px;font-weight:normal;margin:0 0 8px}.card-copy p{font:13px/1.7 Arial,sans-serif;color:var(--muted);min-height:44px;margin:0 0 15px}
-.soft{background:#f7e9e7}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}.product img{height:185px}.product-info{padding:15px}.product-info h3{font-size:18px;font-weight:normal;margin:0 0 5px}.product-info p{font:12px/1.6 Arial,sans-serif;color:var(--muted);margin:0 0 12px}.price{font:12px Arial,sans-serif;color:var(--rose);font-weight:bold}.product .text-order{display:inline-block;margin-top:12px;font:bold 10px Arial,sans-serif;letter-spacing:.06em;color:var(--rose)}
-.hampers{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.hamper-photo{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hamper-photo img{height:235px;border-radius:16px}.hamper-photo img:first-child{grid-row:span 2;height:482px}.hamper-copy h2{font-size:clamp(34px,4vw,49px);font-weight:normal;line-height:1.1;margin:12px 0}.hamper-copy p{font:14px/1.85 Arial,sans-serif;color:var(--muted)}.ticks{list-style:none;padding:0;margin:20px 0}.ticks li{font:13px Arial,sans-serif;padding:9px 0;border-bottom:1px solid #ead6d3}.ticks li:before{content:'♡';color:var(--rose);font-size:17px;margin-right:10px}
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center}.about img{height:390px;border-radius:18px}.about h2{font-size:clamp(32px,4vw,45px);font-weight:normal;line-height:1.12;margin:10px 0}.about p{font:14px/1.9 Arial,sans-serif;color:var(--muted)}
-.order-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;text-align:center}.num{margin:0 auto 13px;width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:var(--rose);font:13px Arial,sans-serif}.step h3{font-size:20px;font-weight:normal;margin:0 0 7px}.step p{font:12px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
-.contact{background:var(--brown);color:var(--cream);text-align:center}.contact .eyebrow{color:#f1c2c8}.contact h2{font-size:clamp(34px,4vw,48px);font-weight:normal;margin:12px 0}.contact p{font:14px/1.8 Arial,sans-serif;color:#eadbd3;max-width:570px;margin:0 auto 23px}.contact .pill{background:#f1c2c8;border-color:#f1c2c8;color:var(--brown)}
-footer{padding:30px 20px;text-align:center;color:var(--muted);font:11px/1.8 Arial,sans-serif}.foot-brand{font: bold 21px Georgia,serif;color:var(--brown)}
-.wa-float{position:fixed;right:19px;bottom:19px;z-index:20;width:57px;height:57px;border-radius:50%;background:#25d366;color:white;display:grid;place-items:center;font:25px Arial,sans-serif;box-shadow:0 6px 22px #0003}
-@media(max-width:850px){nav{display:none}.hero{grid-template-columns:1fr;gap:28px;padding-top:42px}.hero-pics{height:390px}.category-grid{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.hampers,.about{grid-template-columns:1fr}.about img{height:300px}}
-@media(max-width:540px){.nav{padding:12px 15px}.brand-name{font-size:18px}.brand-icon{width:37px;height:37px}.nav>.pill{font-size:10px;padding:10px 12px}.hero{padding:37px 17px 48px}.hero-pics{height:300px;gap:8px}.sticker{width:82px;height:82px;font-size:10px}.section{padding:52px 17px}section{padding:53px 17px}.category-grid,.product-grid,.order-steps{grid-template-columns:1fr}.category-card img{height:210px}.product img{height:220px}.hamper-photo img{height:170px}.hamper-photo img:first-child{height:352px}.about img{height:250px}}
+:root{--cream:#fff8ef;--pink:#f7d9df;--pink2:#f4b9c6;--brown:#44251c;--rose:#c52e62;--gold:#e5a52b;--muted:#735e57;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Arial,Helvetica,sans-serif}
+a{text-decoration:none;color:inherit}.top{background:var(--brown);color:white;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:.08em}
+header{background:rgba(255,248,239,.97);position:sticky;top:0;z-index:10;border-bottom:1px solid #edd9d2}
+.nav{max-width:1100px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-family:Georgia,serif;font-weight:bold;font-size:23px;line-height:1.05}.logo span{color:var(--rose)}.tag{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-top:4px}
+.navlinks{display:flex;gap:22px;font-size:13px;color:var(--muted)}.navlinks a:hover{color:var(--rose)}
+.btn{display:inline-block;background:var(--rose);color:white;padding:13px 20px;border-radius:28px;font-weight:bold;font-size:13px;box-shadow:0 5px 14px #c52e6225}.btn:hover{background:var(--brown)}
+.hero{max-width:1100px;margin:0 auto;padding:32px 20px 26px}
+.heroimg{width:100%;display:block;border-radius:18px;box-shadow:0 12px 35px #593c3020;border:5px solid white}
+.heroactions{text-align:center;margin:22px 0 5px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+section{padding:48px 20px}.wrap{max-width:1100px;margin:auto}
+.heading{text-align:center;margin-bottom:26px}.eyebrow{color:var(--rose);font-weight:bold;text-transform:uppercase;letter-spacing:.16em;font-size:11px}
+h1,h2,h3{font-family:Georgia,serif}h2{font-size:34px;font-weight:normal;margin:8px 0 10px}.heading p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid #f0dcd6;border-radius:17px;padding:26px 22px;text-align:center;box-shadow:0 5px 20px #603c3010}
+.emoji{font-size:43px;line-height:1.3}.card h3{font-size:23px;font-weight:normal;margin:10px 0 7px}.card p{font-size:13px;line-height:1.6;color:var(--muted);min-height:42px;margin:0 0 16px}
+.soft{background:#f9e7e9}
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.offerbox{background:white;border-radius:18px;padding:28px;border:1px solid #f0d6d7}
+.offerbox h2{margin-top:0}.offerbox p{font-size:14px;line-height:1.8;color:var(--muted)}
+.bullets{padding-left:18px;color:var(--muted);font-size:13px;line-height:2}
+.contact{background:var(--brown);color:white;text-align:center}.contact p{color:#f1ded8;font-size:14px;line-height:1.8}.contact .btn{background:#f5c5d1;color:var(--brown)}
+footer{text-align:center;padding:24px 15px;color:var(--muted);font-size:12px;line-height:1.8}.footlogo{font: bold 22px Georgia,serif;color:var(--brown)}
+.wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#20c968;color:white;font-size:25px;box-shadow:0 5px 20px #0003;z-index:20}
+@media(max-width:720px){.navlinks{display:none}.nav{padding:12px 15px}.logo{font-size:20px}.hero{padding:18px 12px}.heroimg{border-radius:10px;border-width:3px}section{padding:40px 15px}.cards{grid-template-columns:1fr}.card p{min-height:0}.offer{grid-template-columns:1fr}h2{font-size:29px}}
 </style>
 </head>
 <body>
-<div class="announcement">A COSY PLACE FOR STATIONERY, GIFTS & SWEET MOMENTS · SOHNA</div>
+<div class="top">OUR HOMES SOCIETY, SOHNA · LITTLE THINGS, BIG HAPPINESS</div>
 <header><div class="nav">
-<a class="brand" href="#home"><span class="brand-icon">♡</span><span><span class="brand-name">Our Cozy Shop</span><span class="brand-sub">STATIONERY · CHOCOLATES · GIFTS</span></span></a>
-<nav><a href="#home">Home</a><a href="#stationery">Stationery</a><a href="#chocolates">Chocolates</a><a href="#hampers">Gift Hampers</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
-<a class="pill" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">WhatsApp Us</a>
+  <a href="#home"><div class="logo">Our Cozy <span>Shop ♡</span><div class="tag">STATIONERY & CHOCOLATES</div></div></a>
+  <nav class="navlinks"><a href="#shop">Our Collections</a><a href="#hampers">Gift Hampers</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21" target="_blank" rel="noopener">WhatsApp Us</a>
 </div></header>
 
-<main>
-<section class="hero" id="home">
-<div class="hero-copy"><div class="eyebrow">Your society's little happiness store</div>
-<h1>Little things,<br><em>big happiness.</em></h1>
-<p>Discover everyday stationery, homemade chocolate treats and thoughtful gifts — carefully picked and lovingly packed for the little moments that matter.</p>
-<div class="actions"><a class="pill" href="#stationery">Explore the shop</a><a class="pill light" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20Please%20share%20your%20catalogue." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-<div class="micro">A neighbourhood shop at Our Homes Society, Sohna.</div></div>
-<div class="hero-pics">
-<img class="big" src="https://images.unsplash.com/photo-1455390582262-044c.dead?auto=format&fit=crop&w=900&q=85" alt="Creative stationery desk">
-<img class="small-top" src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=650&q=85" alt="Chocolate treats">
-<img class="small-bottom" src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=650&q=85" alt="Wrapped gift">
-<div class="sticker">Picked with<br><b>love</b> ♡</div>
-</div></section>
+<main id="home">
+  <div class="hero">
+    <img class="heroimg" src="our-cozy-shop-brand.jpg" alt="Our Cozy Shop branding with stationery, homemade chocolates and shop signage">
+    <div class="heroactions">
+      <a class="btn" href="#shop">Explore Our Shop</a>
+      <a class="btn" style="background:#6b4a3e" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20your%20product%20details." target="_blank" rel="noopener">Order on WhatsApp</a>
+    </div>
+  </div>
 
-<section id="collections"><div class="wrap"><div class="section-title"><div class="eyebrow">Find your little favourite</div><h2>Something for every kind of day</h2><p>Useful little things, sweet treats and gifts made more personal.</p></div>
-<div class="category-grid">
-<article class="category-card"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=850&q=85" alt="Notebooks and pens"><div class="card-copy"><h3>Stationery</h3><p>School essentials, college supplies, office basics and cute desk accessories.</p><a class="pill" href="#stationery">Explore stationery</a></div></article>
-<article class="category-card"><img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=850&q=85" alt="Homemade chocolate assortment"><div class="card-copy"><h3>Homemade Chocolates</h3><p>Lovingly prepared chocolate treats for gifting and sweet cravings.</p><a class="pill" href="#chocolates">Explore chocolates</a></div></article>
-<article class="category-card"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=850&q=85" alt="Thoughtful gift box"><div class="card-copy"><h3>Customized Hampers</h3><p>Personalised combinations for birthdays, celebrations and surprises.</p><a class="pill" href="#hampers">Create a hamper</a></div></article>
-</div></div></section>
+  <section id="shop"><div class="wrap">
+    <div class="heading"><div class="eyebrow">Welcome to Our Cozy Shop</div><h2>What are you looking for today?</h2><p>Choose a collection below. One simple click and you can ask us on WhatsApp.</p></div>
+    <div class="cards">
+      <article class="card"><div class="emoji">✏️📚</div><h3>Stationery</h3><p>Notebooks, pens, art supplies, school and college essentials.</p><a class="btn" href="https://wa.me/919312036860?text=Hello%21%20I%20want%20to%20know%20about%20stationery." target="_blank">Ask about stationery</a></article>
+      <article class="card"><div class="emoji">🍫</div><h3>Homemade Chocolates</h3><p>Homemade chocolate treats and sweet little gift packs.</p><a class="btn" href="https://wa.me/919312036860?text=Hello%21%20I%20want%20to%20know%20about%20homemade%20chocolates." target="_blank">Ask about chocolates</a></article>
+      <article class="card"><div class="emoji">🎁</div><h3>Gift Hampers</h3><p>Thoughtful customised gifts for birthdays and special moments.</p><a class="btn" href="https://wa.me/919312036860?text=Hello%21%20I%20want%20to%20create%20a%20custom%20gift%20hamper." target="_blank">Create a hamper</a></article>
+    </div>
+  </div></section>
 
-<section class="soft" id="stationery"><div class="wrap"><div class="section-title"><div class="eyebrow">For notes, ideas & big plans</div><h2>Stationery corner</h2><p>Everyday essentials and delightful finds for kids, students and grown-ups. Ask us for current designs and availability.</p></div>
-<div class="product-grid">
-<article class="product"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=650&q=85" alt="Colourful pens and stationery"><div class="product-info"><h3>Colourful Pens & Pencils</h3><p>Brighten up notes, lists and creative projects.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20details%20for%20pens%20and%20pencils." target="_blank">ASK ON WHATSAPP →</a></div></article>
-<article class="product"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=650&q=85" alt="Notebook and journal"><div class="product-info"><h3>Notebooks & Journals</h3><p>For class notes, plans, thoughts and ideas.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20notebook%20and%20journal%20options." target="_blank">ASK ON WHATSAPP →</a></div></article>
-<article class="product"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=650&q=85" alt="Art and craft supplies"><div class="product-info"><h3>Art & Craft Supplies</h3><p>Creative materials for little makers and projects.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20art%20and%20craft%20supplies." target="_blank">ASK ON WHATSAPP →</a></div></article>
-<article class="product"><img src="https://images.unsplash.com/photo-1455390582262-044c.dead?auto=format&fit=crop&w=650&q=85" alt="Desk stationery arrangement"><div class="product-info"><h3>Study & Desk Essentials</h3><p>Useful little helpers for study tables and work desks.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20study%20and%20desk%20essentials." target="_blank">ASK ON WHATSAPP →</a></div></article>
-</div></div></section>
+  <section class="soft" id="hampers"><div class="wrap offer">
+    <div class="offerbox"><div class="eyebrow">A gift made just for them</div><h2>Make someone smile. ♡</h2><p>Tell us the occasion and your budget. We can help you put together a lovely combination of stationery, homemade chocolates and little surprises.</p><ul class="bullets"><li>Birthday gifts</li><li>Student stationery hampers</li><li>Chocolate gift packs</li><li>Custom gifts for your budget</li></ul><a class="btn" href="https://wa.me/919312036860?text=Hello%21%20I%20would%20like%20to%20discuss%20a%20custom%20gift%20hamper." target="_blank">Enquire on WhatsApp</a></div>
+    <div class="offerbox" style="background:#fff4f0"><div class="emoji" style="font-size:68px;text-align:center">💝 🍫 ✏️</div><h2 style="text-align:center">Dream · Write · Indulge</h2><p style="text-align:center">Small treats. Big happiness. Thoughtfully chosen for our neighbourhood.</p></div>
+  </div></section>
 
-<section id="chocolates"><div class="wrap"><div class="section-title"><div class="eyebrow">A little sweetness goes a long way</div><h2>Homemade chocolate treats</h2><p>Small-batch homemade chocolates, prepared with care. Message us to ask about available flavours, packs and pre-orders.</p></div>
-<div class="product-grid">
-<article class="product"><img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=650&q=85" alt="Chocolate pieces"><div class="product-info"><h3>Chocolate Bites</h3><p>Little sweet bites for a personal treat.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20chocolate%20bite%20options." target="_blank">ASK ON WHATSAPP →</a></div></article>
-<article class="product"><img src="https://images.unsplash.com/photo-1548907040-4d42c7e6c5e7?auto=format&fit=crop&w=650&q=85" alt="Chocolate assortment"><div class="product-info"><h3>Chocolate Gift Packs</h3><p>Sweetly packed for sharing and gifting.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20chocolate%20gift%20pack%20details." target="_blank">ASK ON WHATSAPP →</a></div></article>
-<article class="product"><img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=650&q=85" alt="Chocolate dessert"><div class="product-info"><h3>Special Occasion Treats</h3><p>A sweet addition to birthdays and celebrations.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20I%27d%20like%20to%20enquire%20about%20special%20occasion%20chocolates." target="_blank">ASK ON WHATSAPP →</a></div></article>
-<article class="product"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=650&q=85" alt="Chocolate pieces in a box"><div class="product-info"><h3>Custom Chocolate Boxes</h3><p>Ask about a box made for your occasion.</p><span class="price">Price on enquiry</span><br><a class="text-order" href="https://wa.me/919312036860?text=Hello%21%20I%27d%20like%20to%20enquire%20about%20custom%20chocolate%20boxes." target="_blank">ASK ON WHATSAPP →</a></div></article>
-</div></div></section>
+  <section><div class="wrap"><div class="heading"><div class="eyebrow">Easy ordering</div><h2>How to order</h2><p>Just three simple steps.</p></div><div class="cards">
+    <div class="card"><div class="emoji">👀</div><h3>1. Choose</h3><p>Pick stationery, chocolates or a gift hamper.</p></div>
+    <div class="card"><div class="emoji">💬</div><h3>2. Message</h3><p>Tap WhatsApp and tell us what you need.</p></div>
+    <div class="card"><div class="emoji">♡</div><h3>3. Confirm</h3><p>We will reply with availability, price and pickup details.</p></div>
+  </div></div></section>
 
-<section class="soft" id="hampers"><div class="wrap hampers">
-<div class="hamper-photo"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=850&q=85" alt="Gift hamper with ribbon"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=650&q=85" alt="Wrapped present"><img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=650&q=85" alt="Gift wrapping details"></div>
-<div class="hamper-copy"><div class="eyebrow">Thoughtful gifts, made personal</div><h2>A little box of <em class="accent">happiness.</em></h2><p>Tell us the occasion, your budget and who the gift is for. We can help you create a customised hamper with stationery, homemade chocolates and thoughtful little surprises.</p>
-<ul class="ticks"><li>Birthday and celebration hampers</li><li>Student and stationery gift sets</li><li>Chocolate and stationery combinations</li><li>Custom ideas around your budget</li></ul>
-<a class="pill" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20I%27d%20like%20to%20create%20a%20custom%20gift%20hamper.%20Please%20help." target="_blank">Enquire about a hamper</a></div>
-</div></section>
-
-<section id="about"><div class="wrap about"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=950&q=85" alt="Carefully arranged gifts and lifestyle details"><div><div class="eyebrow">A little hello from us</div><h2>Welcome to <em class="accent">Our Cozy Shop.</em></h2><p>Our Cozy Shop is a neighbourhood store created around the joy of little things — useful stationery, homemade chocolate treats and thoughtful gifts.</p><p>Located at Our Homes Society, Sohna, we want to make everyday shopping and last-minute gifting feel easy, warm and personal. We look forward to welcoming our neighbours.</p><a class="pill" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21" target="_blank">Say hello on WhatsApp</a></div></div></section>
-
-<section class="soft"><div class="wrap"><div class="section-title"><div class="eyebrow">Easy as a little hello</div><h2>How to order</h2><p>Send us a message and we'll help you with availability and order details.</p></div><div class="order-steps">
-<div class="step"><div class="num">01</div><h3>Explore</h3><p>Browse stationery, chocolates and hamper ideas.</p></div>
-<div class="step"><div class="num">02</div><h3>Message us</h3><p>Tell us what you need or share your gifting budget.</p></div>
-<div class="step"><div class="num">03</div><h3>Confirm</h3><p>We'll confirm availability, price and pickup details with you.</p></div>
-</div></div></section>
-
-<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Come say hello</div><h2>Find your happy little corner.</h2><p>Our Cozy Shop<br>Our Homes Society, Sohna, Gurugram, Haryana<br>For product enquiries, hamper orders and shop details, message us on WhatsApp.</p>
-<div class="actions" style="justify-content:center"><a class="pill" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21%20Please%20share%20shop%20location%20and%20details." target="_blank" rel="noopener">Message us on WhatsApp</a><a class="pill light" style="color:#fff8f2;border-color:#d7c3b9" href="https://www.google.com/maps/search/?api=1&query=Our+Homes+Society+Sohna+Gurugram" target="_blank" rel="noopener">Open Google Maps</a></div>
-</div></section>
+  <section class="contact" id="contact"><div class="wrap"><div class="eyebrow" style="color:#f5c5d1">Visit us</div><h2>Right here in your neighbourhood.</h2><p><strong>Our Cozy Shop</strong><br>Our Homes Society, Sohna, Gurugram<br>For product details, orders and shop information, message us.</p><a class="btn" href="https://wa.me/919312036860?text=Hello%21%20Please%20share%20shop%20location%20and%20timings." target="_blank">Chat with us on WhatsApp</a></div></section>
 </main>
-<footer><div class="foot-brand">Our Cozy Shop ♡</div><div>A Cozy Place for Stationery, Gifts & Sweet Moments</div><div>Our Homes Society, Sohna, Gurugram, Haryana</div><div style="margin-top:10px">© <span id="year"></span> Our Cozy Shop. Made with love.</div></footer>
-<a class="wa-float" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21" target="_blank" rel="noopener" aria-label="Chat with Our Cozy Shop on WhatsApp">✆</a>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<footer><div class="footlogo">Our Cozy Shop ♡</div>A Cozy Place for Stationery, Gifts & Sweet Moments<br>Our Homes Society, Sohna, Gurugram<br>© 2026 Our Cozy Shop</footer>
+<a class="wa" href="https://wa.me/919312036860?text=Hello%20Our%20Cozy%20Shop%21" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
 </body></html>
