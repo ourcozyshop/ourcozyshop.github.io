@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#5b3a29">
+<title>Our Cozy Shop — Stationery & Homemade Chocolates</title>
+<meta name="description" content="Our Cozy Shop brings you cute stationery for school, college and study lovers, plus small-batch homemade chocolates. Cozy things, student-friendly prices.">
+<style>
+  :root{
+    --cream:#fffaf3;
+    --paper:#fffdf9;
+    --cocoa:#5b3a29;
+    --cocoa-dark:#3f281c;
+    --caramel:#c47a45;
+    --peach:#f6d7bd;
+    --sage:#8fa68e;
+    --sage-soft:#e8efe6;
+    --ink:#3d332d;
+    --muted:#7a6a60;
+    --line:#eadfd4;
+    --shadow:0 14px 40px rgba(91,58,41,.10);
+    --radius:24px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Trebuchet MS","Segoe UI",system-ui,-apple-system,sans-serif;
+    background:var(--cream);color:var(--ink);line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{width:min(1120px,92%);margin-inline:auto}
+  .topbar{
+    background:var(--cocoa);color:#fff8f0;text-align:center;
+    font-size:.78rem;letter-spacing:.08em;padding:.55rem 1rem;
+  }
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,250,243,.92);
+    backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.7rem}
+  .brand-mark{
+    width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+    background:linear-gradient(145deg,var(--peach),#eab88f);
+    color:var(--cocoa-dark);font-size:1.25rem;box-shadow:inset 0 -3px 0 rgba(91,58,41,.12);
+  }
+  .brand-name{font-size:1.1rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+  .brand-tag{font-size:.66rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+  .nav-links{display:flex;align-items:center;gap:1.4rem;font-size:.9rem;font-weight:600;color:var(--muted)}
+  .nav-links a:hover{color:var(--cocoa)}
+  .nav-cta{
+    background:var(--cocoa);color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+    font-size:.84rem;font-weight:700;white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--cocoa-dark)}
+  .hero{padding:3.4rem 0 2.8rem;position:relative;overflow:hidden}
+  .hero:before{
+    content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,#f9e4cf 0%,rgba(249,228,207,0) 68%);
+    top:-140px;right:-120px;pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;background:var(--sage-soft);
+    color:#526a51;padding:.42rem .85rem;border-radius:999px;font-size:.72rem;
+    font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1.1rem;
+  }
+  h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.08;letter-spacing:-.045em;color:var(--cocoa-dark)}
+  h1 span{color:var(--caramel)}
+  .hero p{color:var(--muted);font-size:1.03rem;max-width:33rem;margin:1.1rem 0 1.7rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+    padding:.9rem 1.35rem;border-radius:999px;font-weight:800;font-size:.9rem;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--cocoa);color:#fff;box-shadow:0 10px 24px rgba(91,58,41,.2)}
+  .btn-primary:hover{background:var(--cocoa-dark)}
+  .btn-ghost{background:var(--paper);color:var(--cocoa);border:1px solid var(--line)}
+  .hero-note{display:flex;align-items:center;gap:.5rem;margin-top:1.3rem;font-size:.78rem;color:var(--muted)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--sage);display:inline-block}
+  .hero-art{
+    background:linear-gradient(160deg,#f7e6d4,#efd0b3);
+    border-radius:34px;padding:2rem;position:relative;min-height:390px;
+    display:grid;grid-template-columns:1fr 1fr;gap:1rem;box-shadow:var(--shadow);
+    border:1px solid #f1ddc7;
+  }
+  .art-card{
+    background:rgba(255,253,249,.85);border-radius:20px;padding:1.2rem;
+    display:flex;flex-direction:column;justify-content:space-between;
+    box-shadow:0 8px 20px rgba(91,58,41,.08);border:1px solid rgba(255,255,255,.8);
+  }
+  .art-card:nth-child(2){transform:translateY(26px)}
+  .art-card:nth-child(3){transform:translateY(-12px)}
+  .art-emoji{font-size:2.3rem;line-height:1}
+  .art-title{font-weight:800;font-size:.92rem;color:var(--cocoa-dark);margin-top:.7rem}
+  .art-sub{font-size:.7rem;color:var(--muted)}
+  .sticker{
+    position:absolute;right:-12px;top:22px;background:var(--sage);color:#fff;
+    padding:.65rem .9rem;border-radius:16px;font-size:.68rem;font-weight:800;
+    transform:rotate(7deg);box-shadow:0 8px 18px rgba(82,106,81,.25);
+  }
+  .strip{border-block:1px solid var(--line);background:var(--paper)}
+  .strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.15rem 0}
+  .strip-item{display:flex;align-items:center;justify-content:center;gap:.55rem;font-size:.78rem;font-weight:700;color:var(--muted);text-align:center}
+  .strip-item span{font-size:1rem}
+  section{padding:4.2rem 0}
+  .section-head{max-width:38rem;margin-bottom:2.2rem}
+  .section-kicker{font-size:.7rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--caramel);margin-bottom:.55rem}
+  h2{font-size:clamp(1.65rem,3.2vw,2.35rem);line-height:1.15;letter-spacing:-.03em;color:var(--cocoa-dark)}
+  .section-head p{color:var(--muted);margin-top:.65rem;font-size:.94rem}
+  .category-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+  .category{
+    border-radius:var(--radius);padding:2rem;position:relative;overflow:hidden;
+    border:1px solid var(--line);min-height:270px;display:flex;flex-direction:column;justify-content:flex-end;
+  }
+  .category.stationery{background:linear-gradient(145deg,#eef4ec,#dfeadd)}
+  .category.chocolate{background:linear-gradient(145deg,#fae9d8,#f2d0b2)}
+  .category-icon{font-size:2.6rem;margin-bottom:auto}
+  .category h3{font-size:1.45rem;color:var(--cocoa-dark);letter-spacing:-.02em;margin-top:1.2rem}
+  .category p{font-size:.88rem;color:var(--muted);margin:.4rem 0 1rem;max-width:26rem}
+  .text-link{font-size:.83rem;font-weight:800;color:var(--cocoa);display:inline-flex;gap:.35rem;align-items:center}
+  .products{background:var(--paper);border-block:1px solid var(--line)}
+  .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  .product{
+    background:#fff;border:1px solid var(--line);border-radius:20px;padding:.75rem;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .product-visual{
+    border-radius:14px;min-height:148px;display:grid;place-items:center;font-size:3rem;
+    background:linear-gradient(145deg,#f8eee4,#f1dfcd);position:relative;overflow:hidden;
+  }
+  .product-visual.green{background:linear-gradient(145deg,#edf3eb,#dbe7d8)}
+  .product-visual.pink{background:linear-gradient(145deg,#fbeaea,#f4d4d2)}
+  .product-visual.gold{background:linear-gradient(145deg,#fbf0d8,#f3ddb2)}
+  .tag{
+    position:absolute;top:.6rem;left:.6rem;background:#fff;color:var(--cocoa);
+    font-size:.6rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;
+    padding:.28rem .5rem;border-radius:999px;
+  }
+  .product-info{padding:.75rem .35rem .35rem}
+  .product h4{font-size:.9rem;color:var(--cocoa-dark);line-height:1.3}
+  .product-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.5rem}
+  .price{font-weight:900;font-size:.9rem;color:var(--cocoa)}
+  .mini-link{font-size:.7rem;font-weight:800;color:var(--sage)}
+  .audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .audience{
+    background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    padding:1.5rem;transition:border-color .2s ease;
+  }
+  .audience:hover{border-color:var(--caramel)}
+  .audience .emoji{font-size:1.8rem}
+  .audience h3{font-size:1rem;margin:.8rem 0 .3rem;color:var(--cocoa-dark)}
+  .audience p{font-size:.82rem;color:var(--muted)}
+  .about{background:var(--sage-soft);border-block:1px solid #dbe6d7}
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:3rem;align-items:center}
+  .about-card{
+    background:var(--paper);border-radius:28px;padding:2rem;box-shadow:var(--shadow);
+    border:1px solid #fff;position:relative;
+  }
+  .about-card .big{font-size:3.4rem;line-height:1}
+  .about-card h3{font-size:1.2rem;margin:.8rem 0 .4rem;color:var(--cocoa-dark)}
+  .about-card p{font-size:.88rem;color:var(--muted)}
+  .about-points{display:grid;gap:.9rem;margin-top:1.4rem}
+  .about-point{display:flex;gap:.7rem;align-items:flex-start;font-size:.86rem;color:var(--ink)}
+  .check{
+    width:22px;height:22px;border-radius:50%;background:#dce8d9;color:#526a51;
+    display:grid;place-items:center;font-size:.7rem;font-weight:900;flex-shrink:0;margin-top:.15rem;
+  }
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;counter-reset:step}
+  .step{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1.5rem;position:relative}
+  .step:before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:.7rem;font-weight:900;letter-spacing:.1em;color:var(--caramel);
+  }
+  .step h3{font-size:.98rem;margin:.6rem 0 .3rem;color:var(--cocoa-dark)}
+  .step p{font-size:.82rem;color:var(--muted)}
+  .cta{
+    background:var(--cocoa);color:#fff;border-radius:32px;padding:3rem 2rem;
+    text-align:center;position:relative;overflow:hidden;
+  }
+  .cta:before,.cta:after{
+    content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.06)
+  }
+  .cta:before{width:220px;height:220px;left:-70px;top:-90px}
+  .cta:after{width:280px;height:280px;right:-100px;bottom:-140px}
+  .cta h2{color:#fff;position:relative}
+  .cta p{color:#eadfd4;max-width:34rem;margin:.8rem auto 1.6rem;font-size:.92rem;position:relative}
+  .cta .btn{position:relative;background:#fff;color:var(--cocoa)}
+  .cta .btn:hover{background:#f8eee4}
+  footer{padding:2.2rem 0 1.6rem;color:var(--muted);font-size:.78rem}
+  .footer-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+  .footer-brand{max-width:22rem}
+  .footer-brand strong{color:var(--cocoa-dark);font-size:1rem}
+  .footer-brand p{margin-top:.35rem}
+  .footer-links{display:flex;gap:1.3rem;flex-wrap:wrap}
+  .footer-links a:hover{color:var(--cocoa)}
+  .foot-bottom{border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  @media(max-width:900px){
+    .nav-links{display:none}
+    .hero-grid,.about-grid{grid-template-columns:1fr}
+    .hero-art{min-height:300px;max-width:460px}
+    .product-grid{grid-template-columns:repeat(2,1fr)}
+    .strip-grid{grid-template-columns:repeat(2,1fr)}
+    .about-grid{gap:2rem}
+  }
+  @media(max-width:640px){
+    .topbar{font-size:.68rem;letter-spacing:.05em}
+    .nav{padding:.75rem 0}
+    .brand-name{font-size:1rem}
+    .nav-cta{padding:.62rem .9rem;font-size:.78rem}
+    .hero{padding:2.3rem 0 2rem}
+    .hero p{font-size:.94rem}
+    h1{font-size:2.35rem}
+    .hero-actions .btn{flex:1;min-width:140px}
+    .hero-art{padding:1.2rem;gap:.7rem;min-height:270px;border-radius:24px}
+    .art-card{padding:.85rem}
+    .art-emoji{font-size:1.8rem}
+    .art-title{font-size:.8rem}
+    .sticker{font-size:.58rem;padding:.5rem .65rem;right:-4px}
+    section{padding:3rem 0}
+    .category-grid,.audience-grid,.steps{grid-template-columns:1fr}
+    .category{min-height:230px;padding:1.6rem}
+    .product-grid{gap:.75rem}
+    .product-visual{min-height:118px;font-size:2.4rem}
+    .product h4{font-size:.8rem}
+    .cta{padding:2.4rem 1.3rem;border-radius:24px}
+    .footer-grid{flex-direction:column;gap:1.2rem}
+    .foot-bottom{flex-direction:column;gap:.5rem}
+    .strip-item{font-size:.7rem;justify-content:flex-start;padding-left:.4rem}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">Handmade with love &nbsp;•&nbsp; Student-friendly prices &nbsp;•&nbsp; Made in small batches</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Our Cozy Shop home">
+      <div class="brand-mark">☕</div>
+      <div>
+        <div class="brand-name">Our Cozy Shop</div>
+        <div class="brand-tag">Stationery &amp; Chocolates</div>
+      </div>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#why">Why Us</a>
+      <a href="#about">Our Story</a>
+      <a href="#order">How to Order</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order Now</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">✦ Your cozy little corner</div>
+        <h1>Padhai ho ya <span>chai break</span> — sab kuch cozy.</h1>
+        <p>Cute stationery for school, college and study lovers, plus small-batch homemade chocolates made with real ingredients and lots of love.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary">Explore the Shop →</a>
+          <a href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn btn-ghost">Order on WhatsApp</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> Perfect for students, gifting and everyday little joys</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sticker">Study buddy<br>approved ♡</div>
+        <div class="art-card"><div class="art-emoji">📓</div><div><div class="art-title">Cozy Notes</div><div class="art-sub">For big ideas</div></div></div>
+        <div class="art-card"><div class="art-emoji">🍫</div><div><div class="art-title">Homemade</div><div class="art-sub">Small batch</div></div></div>
+        <div class="art-card"><div class="art-emoji">✏️</div><div><div class="art-title">Study Kit</div><div class="art-sub">Exam ready</div></div></div>
+        <div class="art-card"><div class="art-emoji">🎁</div><div><div class="art-title">Gift Boxes</div><div class="art-sub">Made with love</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-grid">
+      <div class="strip-item"><span>🌿</span> Handmade in small batches</div>
+      <div class="strip-item"><span>🎒</span> Student-friendly prices</div>
+      <div class="strip-item"><span>🎁</span> Gift-ready packaging</div>
+      <div class="strip-item"><span>💬</span> Easy WhatsApp ordering</div>
+    </div>
+  </div>
+
+  <section id="shop">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Two cozy loves</div>
+        <h2>Pick your happy place.</h2>
+        <p>Everything you need for a prettier desk and a sweeter study break.</p>
+      </div>
+      <div class="category-grid">
+        <article class="category stationery">
+          <div class="category-icon">✏️</div>
+          <h3>Stationery</h3>
+          <p>Notebooks, pens, highlighters and cute desk essentials that make studying feel a little more fun.</p>
+          <a class="text-link" href="https://wa.me/919312036860?text=Hi!%20I%20want%20to%20see%20the%20stationery%20collection." target="_blank" rel="noopener">See stationery →</a>
+        </article>
+        <article class="category chocolate">
+          <div class="category-icon">🍫</div>
+          <h3>Homemade Chocolates</h3>
+          <p>Rich, small-batch chocolates made at home. Perfect for self-treats, festivals and thoughtful gifts.</p>
+          <a class="text-link" href="https://wa.me/919312036860?text=Hi!%20I%20want%20to%20see%20the%20homemade%20chocolate%20collection." target="_blank" rel="noopener">See chocolates →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="products">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Student favourites</div>
+        <h2>Little things, big cozy energy.</h2>
+        <p>A peek at what everyone is loving right now.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="product-visual green"><span class="tag">Bestseller</span>📚</div>
+          <div class="product-info"><h4>Cozy Study Kit</h4><div class="product-meta"><span class="price">₹299</span><span class="mini-link">Order →</span></div></div>
+        </article>
+        <article class="product">
+          <div class="product-visual">📒</div>
+          <div class="product-info"><h4>A5 Dotted Notebook</h4><div class="product-meta"><span class="price">₹199</span><span class="mini-link">Order →</span></div></div>
+        </article>
+        <article class="product">
+          <div class="product-visual pink">🖍️</div>
+          <div class="product-info"><h4>Pastel Highlighters</h4><div class="product-meta"><span class="price">₹149</span><span class="mini-link">Order →</span></div></div>
+        </article>
+        <article class="product">
+          <div class="product-visual gold"><span class="tag">Handmade</span>🍫</div>
+          <div class="product-info"><h4>Chocolate Gift Box</h4><div class="product-meta"><span class="price">₹349</span><span class="mini-link">Order →</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Made for you</div>
+        <h2>For every kind of study day.</h2>
+        <p>Whether you are decorating your first hostel desk or looking for a sweet little gift, we have something cozy for you.</p>
+      </div>
+      <div class="audience-grid">
+        <article class="audience"><div class="emoji">🎒</div><h3>School Kids</h3><p>Fun notebooks, colourful pens and cute supplies that make school mornings happier.</p></article>
+        <article class="audience"><div class="emoji">🎓</div><h3>College Students</h3><p>Affordable study essentials for lectures, late-night revision and hostel desk setups.</p></article>
+        <article class="audience"><div class="emoji">☕</div><h3>Study &amp; Work</h3><p>Cosy desk picks and homemade chocolate breaks for long focus sessions.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-card">
+        <div class="big">🏡</div>
+        <h3>Small shop. Big heart.</h3>
+        <p>Our Cozy Shop started with a simple idea: everyday study things should feel special, and homemade treats should taste like home.</p>
+        <p style="margin-top:.6rem">Every chocolate batch is made with care, and every stationery pick is chosen to make your desk feel a little more you.</p>
+      </div>
+      <div>
+        <div class="section-kicker">Our promise</div>
+        <h2>Cozy, honest and made with care.</h2>
+        <div class="about-points">
+          <div class="about-point"><span class="check">✓</span><span>Small-batch homemade chocolates, made fresh with quality ingredients.</span></div>
+          <div class="about-point"><span class="check">✓</span><span>Stationery chosen for students — useful, cute and budget-friendly.</span></div>
+          <div class="about-point"><span class="check">✓</span><span>Gift-ready packaging for birthdays, festivals and little surprises.</span></div>
+          <div class="about-point"><span class="check">✓</span><span>Friendly WhatsApp support for orders and custom requests.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Simple &amp; easy</div>
+        <h2>How to order.</h2>
+        <p>No complicated checkout. Just message us and we will take it from there.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Say hello</h3><p>Tap the WhatsApp button and tell us what you are looking for.</p></div>
+        <div class="step"><h3>Pick your favourites</h3><p>We will share available products, prices and delivery details.</p></div>
+        <div class="step"><h3>Get it cozy</h3><p>Confirm your order and we will pack it up with love.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Ready for a cozier desk?</h2>
+        <p>Message us on WhatsApp for the latest stationery collection, homemade chocolates and custom gift boxes.</p>
+        <a class="btn" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Chat with Our Cozy Shop →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Our Cozy Shop</strong>
+        <p>Stationery &amp; homemade chocolates for school, college and every cozy study day.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#shop">Shop</a>
+        <a href="#why">Why Us</a>
+        <a href="#about">Our Story</a>
+        <a href="#order">How to Order</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Our Cozy Shop. Made with love.</span>
+      <span>Stationery • Homemade Chocolates</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
