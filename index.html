@@ -2,325 +2,386 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our Cozy Shop – Stationery &amp; Homemade Chocolates</title>
-<meta name="description" content="Our Cozy Shop: cozy stationery for school and college, plus fresh homemade chocolates. Order easily on WhatsApp.">
-<meta name="theme-color" content="#4B2E2A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234B2E2A'/%3E%3Cpath d='M14 26h32v14a12 12 0 0 1-12 12h-8a12 12 0 0 1-12-12z' fill='%23FFDF8E'/%3E%3Cpath d='M46 30h3a5 5 0 0 1 0 10h-3' fill='none' stroke='%23FFDF8E' stroke-width='3'/%3E%3C/svg%3E">
-<meta property="og:title" content="Our Cozy Shop">
-<meta property="og:description" content="Cozy stationery and fresh homemade chocolates.">
-<meta property="og:image" content="images/hero.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Cozy Shop — Stationery &amp; Homemade Chocolates</title>
+<meta name="description" content="Our Cozy Shop — cute stationery for students, kids and college goers, plus fresh homemade chocolates. Order easily on WhatsApp.">
+<meta name="theme-color" content="#fdf6ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cocoa:#4B2E2A;
-    --cocoa-soft:#7A5750;
-    --cream:#FFF4E3;
-    --line:#EBD3B0;
-    --margin:#E9A29A;
-    --butter:#FFDF8E;
-    --caramel:#D99A5B;
-    --blush:#F8D2CB;
-    --sage:#D3E5C6;
-    --oat:#FBE7C6;
-    --white:#FFFCF6;
-    --wa:#2E9E5B;
-    --radius:24px;
-    --shadow:0 6px 0 rgba(75,46,42,.14);
+    --cream:#fffaf0;
+    --cream-2:#fff1d6;
+    --ink:#3a2a1f;
+    --ink-soft:#6b5546;
+    --terracotta:#ff7a59;
+    --terracotta-dark:#e85d3d;
+    --cocoa:#4a2c1a;
+    --butter:#ffd166;
+    --mint:#5ec9a0;
+    --sky:#5bb8e8;
+    --pink:#ff9ec4;
+    --white:#ffffff;
+    --line:#ffe3c2;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(255,122,89,.14);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{
-    font-family:'Nunito',system-ui,sans-serif;
-    color:var(--cocoa);
+    font-family:'Nunito',system-ui,-apple-system,sans-serif;
     background:var(--cream);
-    line-height:1.65;
-    font-size:16px;
-    padding-bottom:86px;
-    -webkit-text-size-adjust:100%;
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
   }
-  h1,h2,h3{font-family:'Fredoka','Nunito',sans-serif;line-height:1.15;color:var(--cocoa);font-weight:600}
-  a{color:inherit}
-  :focus-visible{outline:3px solid var(--cocoa);outline-offset:3px;border-radius:10px}
-  .wrap{width:100%;max-width:980px;margin:0 auto;padding:0 20px}
-  .hand{font-family:'Caveat',cursive;font-weight:700}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,.brand{font-family:'Baloo 2',cursive;line-height:1.15}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
 
-  /* Top bar */
-  .top{position:sticky;top:0;z-index:20;background:var(--cocoa);color:var(--white)}
-  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
-  .logo{font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--white)}
-  .logo span{color:var(--butter)}
-  .top nav{display:flex;gap:4px}
-  .top nav a{text-decoration:none;color:var(--white);font-weight:700;font-size:.92rem;padding:8px 12px;border-radius:999px}
-  .top nav a:active{background:rgba(255,255,255,.18)}
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,246,236,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:9px;font-size:1.28rem;font-weight:800;color:var(--cocoa)}
+  .brand-mark{
+    width:40px;height:40px;border-radius:12px;background:var(--butter);
+    display:grid;place-items:center;overflow:hidden;flex:none;
+    box-shadow:0 3px 0 rgba(74,44,26,.12);
+  }
+  .brand-mark img{width:100%;height:100%;object-fit:cover}
+  .nav-links{display:none;gap:26px;font-weight:700;font-size:.95rem;color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--terracotta)}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:7px;
+    background:var(--terracotta);color:#fff;font-weight:800;font-size:.9rem;
+    padding:9px 16px;border-radius:999px;transition:background .2s;
+  }
+  .nav-cta:hover{background:var(--terracotta-dark)}
+  @media(min-width:820px){.nav-links{display:flex}}
 
   /* Hero */
-  .hero{
-    position:relative;overflow:hidden;
-    background-color:var(--cream);
-    background-image:
-      linear-gradient(to right, transparent 46px, var(--margin) 46px, var(--margin) 48px, transparent 48px),
-      repeating-linear-gradient(to bottom, transparent 0 35px, var(--line) 35px 36px);
-    padding:40px 0 56px;
+  .hero{padding:34px 0 10px}
+  .hero-grid{display:grid;gap:26px;align-items:center}
+  @media(min-width:860px){
+    .hero{padding:56px 0 30px}
+    .hero-grid{grid-template-columns:1.05fr .95fr;gap:44px}
   }
-  .hero::after{
-    content:"";position:absolute;left:0;right:0;bottom:-1px;height:18px;
-    background:radial-gradient(circle at 12px 0, var(--cream) 12px, transparent 13px) 0 0/24px 18px repeat-x;
-    background-color:var(--oat);
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--butter);color:var(--cocoa);
+    font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+    padding:7px 14px;border-radius:999px;margin-bottom:16px;
   }
-  .hero .wrap{padding-left:64px;position:relative}
-  .hello{font-size:1.7rem;color:var(--caramel);line-height:1}
-  .hero h1{font-size:clamp(2.2rem,9.5vw,3.6rem);margin-top:6px;max-width:12ch}
-  .hero h1 mark{background:var(--butter);color:inherit;padding:0 .18em;border-radius:12px}
-  .hero p.lead{margin-top:14px;max-width:32ch;font-size:1.08rem;color:var(--cocoa-soft);font-weight:600}
-
-  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .hero h1{font-size:clamp(2.1rem,7vw,3.4rem);font-weight:800;color:var(--cocoa);letter-spacing:-.01em}
+  .hero h1 .hl{color:var(--terracotta)}
+  .hero p.lead{margin-top:14px;font-size:1.05rem;color:var(--ink-soft);max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
   .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    min-height:50px;padding:0 24px;border-radius:999px;
-    font-weight:800;font-size:1rem;text-decoration:none;border:2px solid var(--cocoa);
-    font-family:'Nunito',sans-serif;box-shadow:0 4px 0 var(--cocoa);
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-weight:800;font-size:.98rem;padding:14px 22px;border-radius:999px;
+    transition:transform .15s,background .2s,box-shadow .2s;
   }
-  .btn.wa{background:var(--wa);color:var(--white)}
-  .btn.ghost{background:var(--white);color:var(--cocoa)}
-  .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--cocoa)}
+  .btn:active{transform:scale(.97)}
+  .btn-primary{background:var(--terracotta);color:#fff;box-shadow:0 8px 20px rgba(198,93,59,.28)}
+  .btn-primary:hover{background:var(--terracotta-dark)}
+  .btn-ghost{background:var(--white);color:var(--cocoa);border:2px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--terracotta);color:var(--terracotta)}
+  .hero-media{position:relative}
+  .hero-media img{
+    width:100%;border-radius:26px;box-shadow:var(--shadow);
+    aspect-ratio:4/3;object-fit:cover;
+  }
+  .hero-badge{
+    position:absolute;bottom:-14px;left:16px;
+    background:var(--white);border:1px solid var(--line);
+    border-radius:16px;padding:10px 16px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:10px;font-weight:800;font-size:.85rem;color:var(--cocoa);
+  }
+  .hero-badge span.dot{width:9px;height:9px;border-radius:50%;background:var(--mint);flex:none}
 
-  section{padding:52px 0}
-  .sec-title{font-size:clamp(1.7rem,6.5vw,2.3rem)}
-  .sec-sub{margin-top:6px;color:var(--cocoa-soft);font-weight:600;max-width:46ch}
+  /* Trust strip */
+  .trust{padding:34px 0 6px}
+  .trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .trust-item{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:14px 10px;text-align:center;
+  }
+  .trust-item .ico{font-size:1.35rem;line-height:1}
+  .trust-item b{display:block;font-size:.82rem;margin-top:6px;color:var(--cocoa)}
+  .trust-item small{display:block;font-size:.72rem;color:var(--ink-soft);line-height:1.3}
 
-  /* Shop */
-  .shop{display:grid;gap:22px;margin-top:28px}
+  /* Section heading */
+  section{padding:44px 0}
+  .sec-head{text-align:center;max-width:620px;margin:0 auto 30px}
+  .sec-head .kicker{
+    font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--terracotta);margin-bottom:8px;
+  }
+  .sec-head h2{font-size:clamp(1.7rem,5vw,2.4rem);color:var(--cocoa)}
+  .sec-head p{margin-top:10px;color:var(--ink-soft)}
+
+  /* Category cards */
+  .cats{display:grid;gap:22px}
+  @media(min-width:820px){.cats{grid-template-columns:1fr 1fr;gap:28px}}
   .cat{
-    position:relative;border-radius:var(--radius);padding:26px 20px 28px;
-    box-shadow:var(--shadow);
+    background:var(--white);border:1px solid var(--line);border-radius:24px;
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
   }
-  .cat::before{
-    content:"";position:absolute;inset:8px;border-radius:calc(var(--radius) - 8px);
-    border:2px dashed rgba(75,46,42,.35);pointer-events:none;
+  .cat img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .cat-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .cat-tag{
+    align-self:flex-start;font-weight:800;font-size:.72rem;letter-spacing:.06em;
+    text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px;
   }
-  .cat.stationery{background:var(--sage)}
-  .cat.choco{background:var(--blush)}
-  .cat h3{font-size:1.55rem}
-  .cat > p{margin-top:2px;font-weight:600;color:var(--cocoa-soft)}
-  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;position:relative}
-  .chip{
-    display:inline-flex;align-items:center;gap:6px;
-    background:var(--white);border:2px solid var(--cocoa);
-    min-height:44px;padding:0 16px;border-radius:999px;
-    font-weight:700;font-size:.95rem;text-decoration:none;
-  }
-  .chip:active{background:var(--butter)}
-  .cat .more{margin-top:18px;font-size:.95rem;font-weight:700;position:relative}
-  .cat .more a{text-decoration:underline;text-underline-offset:3px}
+  .cat.stationery .cat-tag{background:#d9f4e8;color:#1f7a55}
+  .cat.chocolate .cat-tag{background:#ffe0d6;color:#c2410c}
+  .cat h3{font-size:1.5rem;color:var(--cocoa)}
+  .cat p{margin-top:8px;color:var(--ink-soft);font-size:.96rem}
+  .cat ul{list-style:none;margin:16px 0 20px;display:grid;gap:8px}
+  .cat li{display:flex;gap:9px;align-items:flex-start;font-size:.93rem;font-weight:600;color:var(--ink)}
+  .cat li::before{content:"✓";color:var(--terracotta);font-weight:800;flex:none}
+  .cat .btn{margin-top:auto;width:100%}
 
-  /* Photos */
-  .photo{margin:0}
-  .ph{
-    position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:20px;
-    border:3px solid var(--white);box-shadow:var(--shadow), 0 0 0 2px var(--cocoa);
-    background:var(--oat);
-  }
-  .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-  .photo figcaption{margin-top:10px;font-family:'Caveat',cursive;font-weight:700;font-size:1.3rem;color:var(--cocoa-soft);text-align:center;line-height:1.1}
-  .polaroid{
-    background:var(--white);padding:12px 12px 6px;border-radius:12px;
-    box-shadow:var(--shadow), 0 0 0 2px var(--cocoa);
-    max-width:340px;margin-top:30px;position:relative;
-  }
-  .polaroid .ph{box-shadow:none;border:0;border-radius:6px}
-  .cat .photo{position:relative;margin-bottom:20px}
-  .cat .ph{aspect-ratio:16/10}
-  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
-  .gallery .ph{aspect-ratio:1/1;border-radius:18px}
-  .gallery figcaption{font-size:1.1rem}
+  /* Why us */
+  .why{background:var(--cream-2);border-radius:28px;padding:34px 22px;margin:0 20px;border:2px dashed var(--butter)}
+  @media(min-width:820px){.why{padding:46px 40px}}
+  .why-grid{display:grid;gap:16px;margin-top:26px}
+  @media(min-width:700px){.why-grid{grid-template-columns:repeat(3,1fr)}}
+  .why-card{background:var(--white);border-radius:18px;padding:20px;border:1px solid var(--line)}
+  .why-card .ico{font-size:1.6rem}
+  .why-card h4{font-family:'Baloo 2',cursive;font-size:1.12rem;color:var(--cocoa);margin-top:8px}
+  .why-card p{font-size:.9rem;color:var(--ink-soft);margin-top:4px}
 
-  /* Steps */
-  .how{background:var(--oat)}
-  .steps{list-style:none;display:grid;gap:14px;margin-top:26px;counter-reset:s}
-  .steps li{
-    counter-increment:s;position:relative;
-    padding:16px 16px 16px 66px;border-radius:var(--radius);background:var(--white);
-    border:2px dashed var(--caramel);font-weight:600;
+  /* How to order */
+  .steps{display:grid;gap:14px;max-width:760px;margin:0 auto}
+  @media(min-width:700px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{
+    background:var(--white);border:1px solid var(--line);border-radius:18px;
+    padding:20px;display:flex;gap:14px;align-items:flex-start;
   }
-  .steps li::before{
-    content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);
-    width:38px;height:38px;border-radius:50%;background:var(--butter);
-    border:2px solid var(--cocoa);
-    display:flex;align-items:center;justify-content:center;
-    font-family:'Fredoka',sans-serif;font-weight:700;
+  .step .num{
+    width:34px;height:34px;border-radius:50%;background:var(--terracotta);color:#fff;
+    display:grid;place-items:center;font-weight:800;font-family:'Baloo 2',cursive;flex:none;
   }
-  .steps b{display:block;font-family:'Fredoka',sans-serif;font-size:1.12rem;font-weight:600}
+  .step h4{font-family:'Baloo 2',cursive;font-size:1.05rem;color:var(--cocoa)}
+  .step p{font-size:.88rem;color:var(--ink-soft);margin-top:2px}
 
-  /* Why */
-  .why{display:grid;gap:14px;margin-top:26px}
-  .why div{background:var(--white);border:2px solid var(--cocoa);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
-  .why h3{font-size:1.2rem}
-  .why p{font-weight:600;color:var(--cocoa-soft);font-size:.96rem}
+  /* CTA band */
+  .cta-band{
+    background:var(--sky);color:#fff;border-radius:28px;
+    padding:38px 24px;text-align:center;margin:0 20px;
+  }
+  .cta-band h2{font-size:clamp(1.6rem,5vw,2.2rem);color:#fff}
+  .cta-band p{color:#eaf7ff;margin-top:10px;max-width:44ch;margin-left:auto;margin-right:auto}
+  .cta-band .btn-primary{background:var(--butter);color:var(--cocoa);box-shadow:none;margin-top:22px}
+  .cta-band .btn-primary:hover{background:#f5c04a}
 
   /* Footer */
-  footer{background:var(--cocoa);color:var(--white);padding:44px 0 32px;text-align:center}
-  footer .hand{font-size:1.6rem;color:var(--butter);line-height:1}
-  footer h2{color:var(--white);font-size:1.8rem;margin-top:4px}
-  footer p{margin:8px auto 22px;max-width:32ch;color:#EAD7CC;font-weight:600}
-  footer .btn{box-shadow:0 4px 0 #1f110f;border-color:#1f110f}
-  footer small{display:block;margin-top:28px;color:#CDB3A7}
+  footer{padding:36px 0 30px;text-align:center;color:var(--ink-soft);font-size:.86rem}
+  footer .brand{justify-content:center;margin-bottom:10px}
+  footer .foot-links{display:flex;justify-content:center;gap:18px;margin:12px 0;font-weight:700}
+  footer .foot-links a:hover{color:var(--terracotta)}
 
   /* Floating WhatsApp */
-  .float{
-    position:fixed;left:16px;right:16px;bottom:14px;z-index:30;
-    display:flex;align-items:center;justify-content:center;gap:10px;
-    min-height:54px;border-radius:999px;background:var(--wa);color:var(--white);
-    font-weight:800;font-size:1.05rem;text-decoration:none;
-    border:2px solid var(--cocoa);box-shadow:0 4px 0 var(--cocoa);
-    max-width:520px;margin:0 auto;
+  .float-wa{
+    position:fixed;right:16px;bottom:16px;z-index:60;
+    width:56px;height:56px;border-radius:50%;background:#25d366;
+    display:grid;place-items:center;box-shadow:0 8px 22px rgba(37,211,102,.4);
+    transition:transform .15s;
   }
-  .float:active{transform:translateY(2px);box-shadow:0 2px 0 var(--cocoa)}
-  svg.wa-ico{width:22px;height:22px;fill:currentColor;flex:none}
-
-  @media (min-width:720px){
-    body{padding-bottom:0}
-    .shop{grid-template-columns:1fr 1fr}
-    .steps{grid-template-columns:repeat(3,1fr)}
-    .steps li{padding:68px 16px 16px}
-    .steps li::before{left:16px;top:16px;transform:none}
-    .why{grid-template-columns:repeat(3,1fr)}
-    .float{left:auto;right:24px;bottom:24px;max-width:none;padding:0 26px}
-    .hero{padding:72px 0 84px}
-      .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;column-gap:30px}
-    .hero .copy{grid-column:1}
-    .hero .polaroid{grid-column:2;grid-row:1;margin-top:60px;justify-self:center}
-    .gallery{grid-template-columns:repeat(4,1fr)}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-      .btn:active,.float:active{transform:none}
-  }
+  .float-wa:active{transform:scale(.94)}
+  .float-wa svg{width:30px;height:30px;fill:#fff}
+  @media(min-width:820px){.float-wa{right:26px;bottom:26px}}
 </style>
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top">Our<span>Cozy</span>Shop</a>
-    <nav aria-label="Main">
-      <a href="#shop">Shop</a>
-      <a href="#order">How to order</a>
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <span class="brand-mark"><img src="images/logo.png" alt="Our Cozy Shop logo" width="40" height="40"></span>
+      Our Cozy Shop
+    </a>
+    <nav class="nav-links">
+      <a href="#stationery">Stationery</a>
+      <a href="#chocolate">Chocolates</a>
+      <a href="#how">How to Order</a>
     </nav>
+    <a class="nav-cta" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
   </div>
 </header>
 
 <main id="top">
-  <div class="hero">
-    <div class="wrap">
-      <div class="copy">
-      <p class="hello hand">Welcome, come on in!</p>
-      <h1>Cozy study stuff &amp; <mark>sweet</mark> treats</h1>
-      <p class="lead">Stationery for school and college, plus fresh homemade chocolates. Perfect for study breaks.</p>
-      <div class="btns">
-        <a class="btn wa" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
-        <a class="btn ghost" href="#shop">See what we have</a>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✏️ Stationery &nbsp;•&nbsp; 🍫 Homemade Chocolates</span>
+        <h1>Cozy things for <span class="hl">study</span> &amp; sweet treats for <span class="hl">every mood</span>.</h1>
+        <p class="lead">Our Cozy Shop brings you cute, affordable stationery for school, college and kids — plus fresh homemade chocolates made with love.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.44-.72-2.9-1.15-4.72-4.15-4.86-4.34-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.28.58-.35.77-.35.19 0 .39 0 .55.01.18.01.42-.07.65.5.24.58.81 1.99.88 2.13.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.68-.17 1.36z"/></svg>
+            Order on WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#stationery">See what we have</a>
+        </div>
       </div>
+      <div class="hero-media">
+        <img src="images/hero.png" alt="Cozy study desk with stationery and a box of homemade chocolates" width="800" height="600">
+        <div class="hero-badge"><span class="dot"></span> Freshly made • Student friendly</div>
       </div>
-      <figure class="photo polaroid">
-        <div class="ph"><img src="images/hero.jpg" alt="Our Cozy Shop stationery and homemade chocolates" onerror="this.remove()"></div>
-        <figcaption>Fresh from our cozy corner</figcaption>
-      </figure>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust">
+    <div class="wrap trust-row">
+      <div class="trust-item"><div class="ico">🚚</div><b>Easy Ordering</b><small>Just message us on WhatsApp</small></div>
+      <div class="trust-item"><div class="ico">🎒</div><b>For Students &amp; Kids</b><small>School, college &amp; study picks</small></div>
+      <div class="trust-item"><div class="ico">🍫</div><b>Homemade</b><small>Fresh chocolates, made in small batches</small></div>
     </div>
   </div>
 
-  <section id="shop">
+  <!-- CATEGORIES -->
+  <section id="stationery">
     <div class="wrap">
-      <h2 class="sec-title">What we sell</h2>
-      <p class="sec-sub">Tap any item to ask about it on WhatsApp.</p>
+      <div class="sec-head">
+        <div class="kicker">Two things we love</div>
+        <h2>Pick your cozy</h2>
+        <p>Everything you need for a happy study desk — and a little something sweet to go with it.</p>
+      </div>
 
-      <div class="shop">
+      <div class="cats">
         <article class="cat stationery">
-          <figure class="photo"><div class="ph"><img src="images/stationery.jpg" alt="Notebooks, pens and highlighters from Our Cozy Shop" loading="lazy" onerror="this.remove()"></div></figure>
-          <h3>Stationery</h3>
-          <p>For class, exams and notes.</p>
-          <div class="chips">
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Notebooks.">Notebooks</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Pens%20and%20Pencils.">Pens &amp; pencils</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Highlighters.">Highlighters</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Sticky%20Notes.">Sticky notes</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Geometry%20Boxes.">Geometry boxes</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Planners.">Planners</a>
+          <img src="images/stationery.png" alt="Colorful stationery — notebooks, pens, highlighters and stickers" width="800" height="500">
+          <div class="cat-body">
+            <span class="cat-tag">Stationery</span>
+            <h3>Study &amp; School Essentials</h3>
+            <p>Cute, practical and pocket-friendly picks that make studying a little more fun.</p>
+            <ul>
+              <li>Notebooks, diaries &amp; planners</li>
+              <li>Pens, pencils, highlighters &amp; markers</li>
+              <li>Stickers, washi tape &amp; cute erasers</li>
+              <li>Gift sets for kids &amp; college students</li>
+            </ul>
+            <a class="btn btn-primary" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20know%20more%20about%20your%20stationery." target="_blank" rel="noopener">Ask about Stationery</a>
           </div>
-          <p class="more">Need something else? <a target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20do%20you%20have%20some%20other%20stationery%20item%3F">Ask us</a></p>
         </article>
 
-        <article class="cat choco">
-          <figure class="photo"><div class="ph"><img src="images/chocolate.jpg" alt="Homemade chocolates from Our Cozy Shop" loading="lazy" onerror="this.remove()"></div></figure>
-          <h3>Homemade chocolates</h3>
-          <p>Made fresh in small batches.</p>
-          <div class="chips">
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Milk%20Chocolate.">Milk chocolate</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Dark%20Chocolate.">Dark chocolate</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Nutty%20Chocolates.">Nutty bars</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Truffles.">Truffles</a>
-            <a class="chip" target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20to%20know%20about%20Gift%20Boxes.">Gift boxes</a>
+        <article class="cat chocolate" id="chocolate">
+          <img src="images/chocolate.png" alt="Homemade chocolate truffles and bars in a kraft gift box" width="800" height="500">
+          <div class="cat-body">
+            <span class="cat-tag">Homemade Chocolates</span>
+            <h3>Fresh, Handmade Chocolates</h3>
+            <p>Made in small batches with love — perfect for gifting, celebrations or a sweet study break.</p>
+            <ul>
+              <li>Assorted truffles &amp; chocolate bars</li>
+              <li>Gift boxes for birthdays &amp; festivals</li>
+              <li>Custom orders for special occasions</li>
+              <li>Made fresh on order</li>
+            </ul>
+            <a class="btn btn-primary" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20know%20more%20about%20your%20homemade%20chocolates." target="_blank" rel="noopener">Ask about Chocolates</a>
           </div>
-          <p class="more">Want a custom box? <a target="_blank" rel="noopener" href="https://wa.me/919312036860?text=Hi%2C%20I%20want%20a%20custom%20chocolate%20box.">Tell us</a></p>
         </article>
       </div>
     </div>
   </section>
 
-    <section>
-    <div class="wrap">
-      <h2 class="sec-title">A peek into our shop</h2>
-      <p class="sec-sub">Little things that make study time sweeter.</p>
-      <div class="gallery">
-        <figure class="photo"><div class="ph"><img src="images/gallery-1.jpg" alt="Colourful pens and highlighters" loading="lazy" onerror="this.remove()"></div><figcaption>Colourful notes</figcaption></figure>
-        <figure class="photo"><div class="ph"><img src="images/gallery-2.jpg" alt="Homemade chocolate bars" loading="lazy" onerror="this.remove()"></div><figcaption>Fresh chocolate</figcaption></figure>
-        <figure class="photo"><div class="ph"><img src="images/gallery-3.jpg" alt="Notebooks and planners" loading="lazy" onerror="this.remove()"></div><figcaption>Cozy notebooks</figcaption></figure>
-        <figure class="photo"><div class="ph"><img src="images/gallery-4.jpg" alt="Chocolate gift box" loading="lazy" onerror="this.remove()"></div><figcaption>Sweet gift boxes</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="order" class="how">
-    <div class="wrap">
-      <h2 class="sec-title">How to order</h2>
-      <p class="sec-sub">Simple and quick. No sign-up needed.</p>
-      <ol class="steps">
-        <li><b>Pick items</b>Choose what you like from the shop above.</li>
-        <li><b>Message us</b>Tap the green button and send us your list on WhatsApp.</li>
-        <li><b>Get it</b>We confirm your order and share delivery details.</li>
-      </ol>
-    </div>
-  </section>
-
+  <!-- WHY US -->
   <section>
-    <div class="wrap">
-      <h2 class="sec-title">Why Our Cozy Shop</h2>
-      <div class="why">
-        <div><h3>Made for students</h3><p>Stationery picked for school, college and exam days.</p></div>
-        <div><h3>Fresh chocolates</h3><p>Homemade in small batches, not factory made.</p></div>
-        <div><h3>Easy to order</h3><p>Just chat with us on WhatsApp. Quick replies.</p></div>
+    <div class="why">
+      <div class="sec-head" style="margin-bottom:0">
+        <div class="kicker">Why Our Cozy Shop</div>
+        <h2>Small shop, big care</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="ico">💬</div>
+          <h4>Order in a minute</h4>
+          <p>No complicated forms. Just send us a WhatsApp message and we'll help you pick.</p>
+        </div>
+        <div class="why-card">
+          <div class="ico">🎁</div>
+          <h4>Great for gifting</h4>
+          <p>Stationery sets and chocolate boxes make easy, thoughtful gifts for any age.</p>
+        </div>
+        <div class="why-card">
+          <div class="ico">💛</div>
+          <h4>Made with love</h4>
+          <p>Chocolates are homemade in small batches, and every order is packed with care.</p>
+        </div>
       </div>
     </div>
   </section>
+
+  <!-- HOW TO ORDER -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Simple &amp; easy</div>
+        <h2>How to order</h2>
+        <p>Three quick steps — that's it.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div><h4>Tap WhatsApp</h4><p>Hit any "Order on WhatsApp" button on this page.</p></div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div><h4>Tell us what you need</h4><p>Share the items, quantity and your delivery area.</p></div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div><h4>We confirm &amp; pack</h4><p>We'll reply with price and delivery details, then get it ready for you.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section style="padding-top:10px">
+    <div class="cta-band">
+      <h2>Ready to order something cozy?</h2>
+      <p>Message us on WhatsApp — we're happy to help you choose the perfect stationery or chocolate box.</p>
+      <a class="btn btn-primary" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.44-.72-2.9-1.15-4.72-4.15-4.86-4.34-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.28.58-.35.77-.35.19 0 .39 0 .55.01.18.01.42-.07.65.5.24.58.81 1.99.88 2.13.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.68-.17 1.36z"/></svg>
+        Chat with us on WhatsApp
+      </a>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap">
-    <p class="hand" style="margin:0 auto;max-width:none;color:var(--butter)">Study. Snack. Repeat.</p>
-    <h2>Ready to order?</h2>
-    <p>Send us a message and we will get back to you soon.</p>
-    <a class="btn wa" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Chat on WhatsApp</a>
-    <small>© <span id="yr">2026</span> Our Cozy Shop</small>
+    <div class="brand"><span class="brand-mark"><img src="images/logo.png" alt="Our Cozy Shop logo" width="40" height="40"></span> Our Cozy Shop</div>
+    <p>Stationery for study &amp; homemade chocolates for every mood.</p>
+    <div class="foot-links">
+      <a href="#stationery">Stationery</a>
+      <a href="#chocolate">Chocolates</a>
+      <a href="#how">How to Order</a>
+    </div>
+    <p>© <span id="year">2026</span> Our Cozy Shop. All rights reserved.</p>
   </div>
 </footer>
 
-<a class="float" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp">
-  <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.800 1 1-3.700-.2-.4a9.800 9.800 0 0 1-1.500-5.200C2.100 6.500 6.600 2 12 2c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.200c-.2.200-.4.200-.7.100-.3-.1-1.200-.4-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.5.100-.6l.5-.5.300-.5c.1-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.4-.5-.7-.5h-.6c-.2 0-.5.1-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.2.200 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.700.2 1.400.2 1.900.1.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.2-.3-.2-.6-.4z"/></svg>
-  Order on WhatsApp
+<a class="float-wa" href="https://wa.me/919312036860?text=Hi%20Our%20Cozy%20Shop!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.44-.72-2.9-1.15-4.72-4.15-4.86-4.34-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.26-.28.58-.35.77-.35.19 0 .39 0 .55.01.18.01.42-.07.65.5.24.58.81 1.99.88 2.13.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.68-.17 1.36z"/></svg>
 </a>
 
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
